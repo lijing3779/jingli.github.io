@@ -2047,7 +2047,7 @@ hr {
 /*BUTTON*/
 .button-underline {
 	font-family: 'Manrope';
-	color: var(--color-hero);
+	color: var(--color-text);
 	background-color: none;
 	border: 0;
 	background: none;
@@ -2060,8 +2060,8 @@ hr {
 
 .button-underline:hover,
 .button-underline:focus {
-	color: var(--color-hero);
-	text-decoration: underline 0.5px var(--color-hero);
+	color: var(--color-text);
+	text-decoration: underline 0.5px var(--color-text);
 	/*cursor: url("https://isjingli.com/img/cursor-oval-blk.svg"), auto;*/
 
 
@@ -2510,20 +2510,22 @@ img {
 	/*    font-weight: bold;*/
 	font-size: 18px;
 	/*    position: center;*/
-	background-color: var(--color-hero);
-	border: var(--color-hero-light) 0px solid;
+	background-color: var(--color-text);
+	border: var(--color-text) 0px solid;
+	transition: background-color 0.2s ease;
 
 }
 
 .button-cta:hover {
-	background-color: var(--color-hero-dark);
-	border: var(--color-hero-light) 0px solid;
+	background-color: #4a4a4a;
+	border: #4a4a4a 0px solid;
 }
 
 
 .button-outline {
+	transition: background-color 0.2s ease, color 0.2s ease;
 	outline: 0;
-	color: var(--color-black);
+	color: var(--color-text);
 	text-align: center;
 	background-color: transparent;
 	line-height: 18px;
@@ -2531,7 +2533,7 @@ img {
 	margin: 0.7em 0em;
 	border-radius: 2em;
 	font-size: 1.0em;
-	border: var(--color-black);
+	border: var(--color-text);
 	border-width: 1px;
 	border-style: solid;
 	/*font-weight: bold;*/
@@ -2550,13 +2552,15 @@ img {
 
 .button-outline:hover {
 	outline: 0;
-	border: var(--color-hero) 1px solid;
-	color: var(--color-hero)
+	border: var(--color-text) 1px solid;
+	background-color: var(--color-text);
+	color: #fff;
 }
 
 .button-outline-s {
+	transition: background-color 0.2s ease, color 0.2s ease;
 	outline: 0;
-	color: var(--color-black);
+	color: var(--color-text);
 	text-align: center;
 	background-color: transparent;
 	line-height: 16px;
@@ -2564,7 +2568,7 @@ img {
 	margin: 0.5em 0em;
 	border-radius: 2em;
 	font-size: 0.9em;
-	border: var(--color-black);
+	border: var(--color-text);
 	border-width: 1px;
 	border-style: solid;
 	position: center;
@@ -2572,8 +2576,21 @@ img {
 
 .button-outline-s:hover {
 	outline: 0;
-	border: var(--color-hero) 1px solid;
-	color: var(--color-hero)
+	border: var(--color-text) 1px solid;
+	background-color: var(--color-text);
+	color: #fff;
+}
+
+/* Outline button on dark cards (e.g. Miles+): white outline, fills white on hover */
+.button-outline-s.button-light {
+	color: #fff;
+	border-color: #fff;
+}
+
+.button-outline-s.button-light:hover {
+	background-color: #fff;
+	border-color: #fff;
+	color: var(--color-text);
 }
 
 .button-fake-s {
