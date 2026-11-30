@@ -1286,7 +1286,7 @@ p {
 /* The progress bar (scroll indicator) */
 .progress-bar {
 	height: 7px;
-	background: var(--color-hero);
+	background: var(--color-text);
 	width: 0%;
 }
 
