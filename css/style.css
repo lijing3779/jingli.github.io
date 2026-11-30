@@ -2963,3 +2963,18 @@ ol li {
 #works > a { display: block; height: 100%; }
 #works .case-card { height: 100%; display: flex; flex-direction: column; }
 #works .case-img { margin-top: auto; }
+
+/* Mobile: tighter vertical spacing on the home page (about half of desktop) */
+@media (max-width: 600px) {
+	body > br:first-child { display: none; }                 /* space above the header */
+	.logo { margin-top: 0 !important; }
+	.section-gap br { display: none; }                       /* gaps between sections */
+	.section-gap.gap-1 { height: 72px; }
+	.section-gap.gap-2 { height: 145px; }
+	.section-gap.gap-3 { height: 51px; }
+	#ai-playground .container-nav { padding-top: 1.5rem !important; }
+	#ai-playground .case-card { margin-top: 1.5em !important; margin-bottom: 1.5em !important; }
+	footer.mt-6 { margin-top: 1.5rem !important; }
+	.hero .button-cta, .hero .button-outline { margin-bottom: 0.2rem !important; }  /* gap between hero buttons */
+	.case-card h4 { padding-bottom: 0.35em !important; }    /* gap under case study titles */
+}
