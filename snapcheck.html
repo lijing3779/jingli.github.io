@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/grid.css">
+	<link rel="stylesheet" href="https://use.typekit.net/zyp5pkh.css">
+	<link rel="preconnect" href="https://fonts.gstatic.com">
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+		rel="stylesheet">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap"
+		rel="stylesheet">
+	<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+	<title>SnapCheck Web App Redesign - Jing Li</title>
+	<script src="js/sidenav.js"></script>
+	<script src="js/slides.js"></script>
+	<script src="js/topbar.js"></script>
+</head>
+
+<body class="snapcheck">
+
+	<!-- <body oncontextmenu="return false;"> -->
+
+
+	<div class="header">
+		<div class="progress-container">
+			<div class="progress-bar" id="myBar" style="background: #"></div>
+		</div>
+	</div>
+
+	<header class="navbar" style="background-color: FFF1D4;" id="top">
+		<div class="container-nav flex-parent flex-wrap">
+
+			<div class="flex-child ">
+				<a href="index.html">
+					<img src="img/logo-name.svg" class="logo">
+				</a>
+			</div>
+
+			<input type="checkbox" class="hidden" id="nav-menu">
+			<label for="nav-menu" style="">
+				<img src="img/menu.svg" alt="">
+			</label>
+
+			<nav class="nav nav-tabs flex-none ">
+				<ul class="color-grey-3">
+					<li><a href="index.html">
+							<p class="p- ">Work</p>
+						</a></li>
+
+					<li><a href="about.html">
+							<p class="p- ">About</p>
+						</a></li>
+					<li><a href=" https://drive.google.com/file/d/1qgL5K1CNeyF_Dqw8vbQFWYK6vqGQyzKB/view?usp=sharing"
+							target="_blank">
+							<p class="p ">Resume</p>
+						</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+
+
+	<main>
+
+
+		<section style="background-color: FFF1D4; padding-top: 1px;" id="hero">
+			<div class="container-950">
+				<div class="text-center mt-5">
+					<h2 class="pt-4">SnapCheck</h2>
+					<p class="mt-3">Redesigning SnapCheck responsive web app version 5.0.</p>
+				</div>
+
+				<div class="pt-3 hero-image">
+					<img src="img/SC-hero.png" class="center-100 pt-5" alt="">
+				</div>
+
+			</div>
+		</section>
+
+
+
+		<section id="SC-intro">
+			<div class="container-text">
+				<!-- <h4 class="pt-4" >Redesigning SnapCheck responsive web app</h4> -->
+
+				<div class="row row-gap mt-5 mb-6">
+
+
+
+					<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 pt-6 pb-4">
+						<!-- <div class="kicker">Overview</div> -->
+						<p class="p-b-l">Overview</p>
+
+						<p class=" mt-3">SnapCheck is paperless digital check technology for B2B electronic check
+							payments. Providing fast, secure, cost-effective paperless check payments for the
+							enterprise.</p>
+						<p class="p mt-2" style="margin-bottom: 2em;">The goal of this project was to create a new web
+							app interface that leverages the banking experience through a new visual style and modern
+							design system.</p>
+					</div>
+
+
+					<!-- DESKTOP-ONLY -->
+
+					<div class="col-xs-6 col-sm-6 col-md-2 col-lg-2   display-desktop">
+						<p class="p-b mb-0">Timeline</p>
+						<p class="p-s mt-3">6 Months</p>
+					</div>
+
+					<div class="col-xs-6 col-sm-6 col-md-4 col-lg-4 display-desktop">
+						<p class="p-b mb-0">Team</p>
+						<!-- <p class="p-s mt-3" >
+						<span ><a href="https://www.linkedin.com/in/luna-mok/" target="_blank">Luna Mok - UX designer</a></span>
+					</p>
+					<p class="p-s mt-1" >
+						<span ><a href="https://www.linkedin.com/in/michelle-yuan-gao/" target="_blank">Michelle Gao - UX designer</a></span>
+					</p> -->
+						<p class="p-s mt-3">
+							<span><a href="https://www.linkedin.com/in/kruszka/" target="_blank">Ken Kruszka - CEO
+								</a></span>
+						</p>
+						<p class="p-s mt-1">
+							<span><a href="https://www.linkedin.com/in/ajaypal/" target="_blank">Ajay Singh - CTO
+								</a></span>
+						</p>
+						<p class="p-s mt-1">
+							<span><a href="https://www.linkedin.com/in/emilyhuanyingyu/" target="_blank">Emily Yu -
+									Front-end Engineer </a></span>
+						</p>
+						<p class="p-s mt-1">
+							<span><a href="https://www.linkedin.com/in/shabana-shaikh-39810b129/"
+									target="_blank">Shabana Shaikh - QA Engineer </a></span>
+						</p>
+					</div>
+
+					<div class="col-xs-6 col-sm-6 col-md-4 col-lg-3 display-desktop">
+						<p class="p-b mb-0">Methods</p>
+						<p class="p-s ml-0 mt-3">In-Person & Remote Studies, Card Sorting, Iterative Testing</p>
+					</div>
+
+					<div class="col-xs-6 col-sm-6 col-md-2 col-lg-3 display-desktop">
+						<p class="p-b mb-0">Tools</p>
+						<p class="p-s ml-0 mt-3">Figma, Canva, Octopus</p>
+					</div>
+
+					<!-- MOBLIE-ONLY -->
+
+					<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6  display-mobile">
+
+						<p class="p-b mb-0">Timeline</p>
+						<p class="p-s mt-1">6 Months</p>
+
+						<p class="p-b mt-4 mb-0">Team</p>
+						<p class="p-s mt-1"> Design Team
+							<span><a href="https://www.linkedin.com/in/luna-mok/" target="_blank">Luna Mok</a></span>,
+							<span><a href="https://www.linkedin.com/in/michelle-yuan-gao/" target="_blank">Michelle
+									Gao</a></span>
+						</p>
+						<p class="p-s mt-1">CEO
+							<span><a href="https://www.linkedin.com/in/kruszka/" target="_blank">Ken Kruszka</a></span>
+						</p>
+						<p class="p-s mt-1">CTO
+							<span><a href="https://www.linkedin.com/in/ajaypal/" target="_blank">Ajay Singh</a></span>
+						</p>
+						<p class="p-s mt-1">Front-end Engineer< span><a
+									href="https://www.linkedin.com/in/emilyhuanyingyu/" target="_blank">Emily
+									Yu</a></span>
+						</p>
+						<p class="p-s mt-1">QA Engineer
+							<span><a href="https://www.linkedin.com/in/shabana-shaikh-39810b129/"
+									target="_blank">Shabana Shaikh</a></span>
+						</p>
+
+						<!-- DESKTOP -->
+						<div class="display-desktop">
+							<p class="p-b mt-4 mb-0">Methods</p>
+							<p class="p-s ml-0 mt-1">In-Person & Remote Studies, Card Sorting, Iterative Testing</p>
+							<p class="p-b mt-4 mb-0">Tools</p>
+							<p class="p-s ml-0 mt-1">Figma, Canva, Octopus</p>
+						</div>
+
+					</div>
+
+					<!-- MOBLIE-ONLY -->
+					<div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 ml-5-l display-mobile">
+						<p class="p-b  mb-0">Methods</p>
+						<p class="p-s ml-0 mt-1">In-Person & Remote Studies, Card Sorting, Iterative Testing</p>
+
+						<p class="p-b mt-4 mb-0">Tools</p>
+						<p class="p-s ml-0 mt-1">Figma, Canva, Octopus</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<hr class="pt-0 pb-0 mt-0 mb-0">
+
+
+		<section id="">
+
+			<div class="container-max bg-">
+				<div class="container-text pt-6 ">
+					<div class="kicker">Before & After</div>
+					<div class="second-kicker">
+						<h4>Elevate From Version 4.0 to 5.0.</h4>
+					</div>
+					<p class="">First let's take a look at some screenshots, include the <span
+							class="p-b">Dashboard</span>, <span class="p-b">Single pay form</span>, <span
+							class="p-b">Batch pay</span>, <span class="p-b">Deposit</span>, <span
+							class="p-b">History</span>, and <span class="p-b"> Profile</span>. Current version 4.0 has
+						an old-fashion style of an accounting system right? The product owner agrees with that LOL.</p>
+
+
+				</div>
+			</div>
+
+			<!-- fixed side nav -->
+
+			<div class="fixed-sidenav" id="sidenav">
+				<a href="#define" class="nav-item">
+					<p class="ml-3">Problem</p>
+				</a>
+				<a href="#see" class="nav-item">
+					<p class="ml-3">Analyze</p>
+				</a>
+				<a href="#set" class="nav-item">
+					<p class="ml-3">Goals</p>
+				</a>
+				<a href="#research" class="nav-item">
+					<p class="ml-3">Research</p>
+				</a>
+				<a href="#design" class="nav-item">
+					<p class="ml-3">Design</p>
+				</a>
+				<a href="#highlights" class="nav-item">
+					<p class="ml-3">Highlights</p>
+				</a>
+				<a href="#reflection" class="nav-item">
+					<p class="ml-3">Reflections</p>
+				</a>
+			</div>
+
+
+			<div class="product-img pt-6 ">
+				<img src="img/SC-b&a.png" alt="snapcheck-before-n-after" class="center-90 ">
+			</div>
+
+			<!-- <div class="container pb-6">	
+			<div class="product-img pt-6 "> 	
+			 	<img src="img/SC-b&a.png" alt="snapcheck-before-n-after" class="center-90 ">
+		    </div>
+		</div> -->
+
+
+		</section>
+
+		<!-- <hr class="pt-0 pb-0 mt-0 mb-0"> -->
+
+		<section id="define" class="bg-white">
+
+			<div class="container-max ">
+
+				<div class="container-text pt-6">
+					<div class="kicker">Problem</div>
+
+					<div class="second-kicker">
+						<h4>Putting all information without considering one principal.</h4>
+					</div>
+
+					<p class="">It's a common problem when we design a page of content either physical or digital. All
+						of the information and new features get added over the versions, but it's never consider to
+						organize well like group, section, and overall experience.</p>
+
+					<h6 class=" mt-4 ">When in Doubt Just Throw it on the page with a line break.</h6>
+
+					<p class="mt-2 mb-">Results? Busy and confusing pages that frustrated users and our partners.</p>
+
+					<div class="product-img pt-6 ">
+						<img src="img/giphy.gif" alt="" class="center-40 gif">
+						<p class="footer mt-2 pb-6 text-center">Just throw it on the page!</p>
+					</div>
+				</div>
+
+
+			</div>
+
+			<div class="bg-w pt-6 pb-6">
+
+				<div class="container-text ">
+					<div class="kicker">Current Experience</div>
+					<div class="second-kicker">
+						<h4>Some examples illustrate the problem. </h4>
+					</div>
+					<h6 class="">How do I check the email address of my past transactions?</h6>
+					<ol class="p">
+						<li>
+							<p>Click to jump to <span class="p-b">History Page</span></p>
+						</li>
+						<li>
+							<p>Click the <span class="p-b">payment</span> you want to check</p>
+						</li>
+						<li>
+							<p>Scroll down down down to find the <span class="p-b">recipient email address</span></p>
+						</li>
+					</ol>
+					<p class=" ">Ok, when you have 50 or more orders, you might not willing to scroll down 50 times to
+						see important information, right?</p>
+
+
+				</div>
+				<div class="container">
+					<div class="product-img pt-6 ">
+						<img src="img/SC-example1.png" alt="" class="center-100 ">
+					</div>
+					<p class="footer mt-2 pb-5 text-center">That important recipient email is like hiding at a dark
+						corner that wants to be left alone. </p>
+				</div>
+
+
+				<div class="container-text">
+					<h6 class="mt-6">Issues about account management?</h6>
+					<p class="italic mt-2 mb">"How these two pages under BANK ACCOUNT look different?"</p>
+				</div>
+				<div class="container">
+					<div class="product-img pt-6 ">
+						<img src="img/SC-example2.png" alt="" class="center-100 ">
+					</div>
+					<p class="footer mt-2 pb-5 text-center">To manage bank accounts, the list is not even clear how many
+						banks or accounts do I have.</p>
+
+				</div>
+				<div class="container-text">
+					<ol class=" mt-2 ">
+						<li>
+							<p>In navbar, we have to <span class="p-b">Manage Account</span> in the bank account
+								section, and then we also have repeat <span class="p-b">Add Bank</span> and <span
+									class="p-b">Link Bank</span> listed below?
+							</p>
+						</li>
+						<li>
+							<p><span class="p-b">Account profile</span> is blended in the background canvas?
+							</p>
+						</li>
+						<li>
+							<p><span class="p-b">Content width difference</span> on pages under the same group has no
+								reason.
+							</p>
+						</li>
+						<li>
+							<p>The primary call-to-action button seems to have <span class="p-b">full width</span> with
+								whatever screen.
+							</p>
+						</li>
+					</ol>
+				</div>
+
+
+
+				<div class="container-text pt-6">
+
+					<h6>Why Responsive Web App?</h6>
+
+					<p class="p mt-3 ">They’re important to users and the business.</p>
+					<ul class="">
+						<li>
+							<p>Most business users use this on the <span class="p-b">desktop browser </span>during
+								office time.</p>
+						</li>
+						<li>
+							<p><span class="p-b">Medium to low cost</span>, web apps can be built in a shorter period,
+								and easier to maintain.</p>
+						</li>
+						<li>
+							<p>Web apps need an active internet connection to run, make sense for our <span
+									class="p-b">money-involved </span>business.</p>
+						</li>
+						<li>
+							<p>Responsive web apps give users choice, especially for small business owners.</p>
+						</li>
+					</ul>
+
+					<div class="product-img pt-6 ">
+						<img src="img/responsive-web-design-a-working-example.gif" alt="" class="center-100 ">
+					</div>
+					<p class="footer mt-2 pb-5 text-center">Example of responsive web design.</p>
+
+				</div>
+
+			</div>
+
+		</section>
+
+		<hr class="pt-0 pb-0 mt-0 mb-0">
+
+		<section id="see" class="bg- pb-6">
+			<div class="container-text pt-6">
+
+				<div class="kicker">Empathize</div>
+				<div class="second-kicker">
+					<h4>What other enterprises do with their web applications?</h4>
+				</div>
+
+				<p class="p mt-">As a team, we knew that the movement was in information grouping, AKA <span
+						class="p-b">card design</span>, but we needed to gather good examples and see what other
+					enterprises do.
+				</p>
+
+				<p class="p mt-">To get everyone on board, we gathered some good references that demonstrate some key
+					points and insights:
+				</p>
+
+				<div class="see-example-1">
+					<h6 class=" mt-6 ">Card design works better for grouping information & collections of heterogeneous
+						items.</h6>
+					<p class="mt-2 mb-">With cards, users can effectively scan the whole page to see content that not
+						all are of the same basic type and media together.</p>
+					<p class="mt-2 mb-">Each card presents a summary and link to additional details.</p>
+					<div class="product-img pt-6">
+						<img src="img/salesforcedashboard.png" alt="" class="center-100">
+						<p class="footer mt-2 pb-4 text-center">Salesforce's dashboard system</p>
+					</div>
+
+				</div>
+
+
+
+				<div class="see-example-2 mt-6">
+					<h6 class=" mt-4 ">Cards allow for flexible & responsive layouts.</h6>
+					<p class="mt-2 mb-">Cards are easier to visually use a <span class="p-b">column grid</span>, which
+						is popular in HTML5, like modules or blocks on a page.</p>
+					<p class="mt-2 mb-">Cards with a style system make web apps keep <span class="p-b">consistent</span>
+						in a natural way.</p>
+
+					<div class="product-img pt-6">
+						<img src="img/quickbooks-dashboard-desktop-mobile.svg" alt="" class="center-100">
+						<p class="footer mt pb-4 text-center">Quickbook's dashboard desktop & mobile</p>
+					</div>
+
+
+				</div>
+
+				<div class="see-example-3 mt-6">
+					<h6 class=" mt- ">Cards Have 4 Key Properties that Boost the Business:</h6>
+					<p class="mt-2 mb-">Card design received a lot of attention in the software-design world, with many
+						high-profile sites and companies (e.g., Google’s Material Design, Twitter's card component)
+						embracing them and more following.</p>
+					<div class="product-img pt-4">
+						<img src="img/SC-card.png" alt="" class="pb-5 center-100">
+						<img src="img/SC-cards.webp" alt="" class="center-40">
+						<p class="footer mt-2 pb-4 text-center">Card groupings are good in many ways.</p>
+					</div>
+
+
+				</div>
+
+			</div>
+
+		</section>
+
+
+
+
+		<hr class="pt-0 pb-0 mt-0 mb-0">
+
+		<section id="set" class="bg-white">
+			<div class="container-text pt-6 pb-6">
+
+				<div class="kicker">Goals</div>
+				<div class="second-kicker">
+					<h4>What do we want to achieve about this project? and constrains?</h4>
+				</div>
+				<!-- <h4 class="" >3. Set Project Goals</h4> -->
+				<p class="p mt-3">We lined up the team, we defined the problem and direction to go, now it's time to
+					begin the down to earth work.
+				</p>
+				<div class="product-img pt-6">
+					<img src="img/SC-process-goals.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">SnapCheck's design process.</p>
+				</div>
+				<p class="mt-2 mb-">With settled goals of the project, our cross-functional team has an agreement about
+					what we want to achieve when we finish this project, and helps a lot about focusing the key points
+					while we exploring and brain-storming.
+				</p>
+				<div class="product-img pt-6">
+					<img src="img/SC-limit.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">Our goals in general.</p>
+				</div>
+				<h6 class="mt-4">Main Goals:</h6>
+				<ul class="mt- ">
+					<li>
+						<p>Reorganize page structure with card-style components.
+						</p>
+					</li>
+					<li>
+						<p>Revamp pages to a better visual hierarchy.
+						</p>
+					</li>
+				</ul>
+				<h6 class="mt-4">Side Goals:</h6>
+				<ul class="mt- ">
+					<li>
+						<p>Enhance the color using based on the new brand style guide.
+						</p>
+					</li>
+					<li>
+						<p>Improve section & category naming.
+						</p>
+					</li>
+				</ul>
+				<p class="mt-4 mb-">This will help the team during the design process that we are not redesigning the
+					whole app like NAV var, payment & deposit workflows.</p>
+
+			</div>
+
+		</section>
+
+		<hr class="pt-0 pb-0 mt-0 mb-0">
+
+		<section id="research" class="bg- pb-6">
+
+			<div class="container-text pt-6">
+				<div class="kicker">Research</div>
+				<div class="second-kicker">
+					<h4>How could we find and interact with our users?</h4>
+				</div>
+				<div class="product-img pt-6">
+					<img src="img/SC-process-research.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">If we want data to help, we must research, thoroughly.</p>
+				</div>
+				<ul class="mt-4 ">
+					<li>
+						<p>
+							As a start-up with a small team, we don't have a User Researcher to look for help.
+						</p>
+					</li>
+					<li>
+						<p>
+							As a 2B web app, we don't have many end users we could interviewing and get feedback.
+						</p>
+					</li>
+				</ul>
+				<p class="mt- mb-">How might we just start brainstorming and throw ideas on the table?</p>
+				<p class="p-b mt-2 mb-">We knew that only doing research was the right way to further develop a good
+					design, and then we followed a reasonable research path and tried our best to collect information.
+				</p>
+
+
+				<div class="product-img pt-6">
+					<img src="img/SC-research.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">Methods we use in the research process.</p>
+				</div>
+			</div>
+
+
+
+			<!-- RESEARCH HIGHLIGH 1 -->
+
+			<div class="container-text pt-6">
+				<div class="kicker">Usability Testing</div>
+				<div class="second-kicker">
+					<h4>What do users really need and what could we learn from them?</h4>
+				</div>
+				<!-- <h4 class="mt-">Usability Testing Highlights:</h4> -->
+				<p class="mt- mb-">Despite we are not very easy to get to end business enterprise users, we have
+					connected some secondary users(Accounting Specialist & Small Business Owners), as well as our just
+					on-boarding colleagues to explore some of:</p>
+				<ul class="mt-4 ">
+					<li>
+						<p>our web app (Desktop & Mobile).
+						</p>
+					</li>
+					<li>
+						<p>competitor's products.
+						</p>
+					</li>
+					<li>
+						<p>any related feature or app we could learn.
+						</p>
+					</li>
+				</ul>
+
+				<h6 class=" mt-5 ">Our business users like to " snap " a check.</h6>
+				<p class="mt-2 mb-">Most users would like to finish their tasks smoothly and fast every time.</p>
+				<p class="mt mb-">They come to pay a single recipient, do payroll, or confirm deposits. </p>
+				<div class="product-img pt-">
+					<img src="img/SC-quote.png" alt="" class="center-100">
+				</div>
+
+				<h6 class=" mt-4 ">Users got lost in a long list of plain text.</h6>
+				<p class="mt-2 mb-">Users were easy to lose when they browsing a bord list of numbers and text, lack of
+					visual hierarchy was slowing down their task.</p>
+
+				<div class="product-img pt-6">
+					<img src="img/SC-plaintext.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">In the old version of the Profile Page, groups of
+						information are nearly invisible with lines and lines.</p>
+				</div>
+				<div class="product-img pt-6">
+					<img src="img/SC-plaintext2.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">The old version of the Profile Page.</p>
+				</div>
+
+				<p class="mt-2 mb-">Imagine a user has 200+ past transactions, how could they browse & find a payment?
+					Just scroll down to the end of the world?</p>
+
+			</div>
+
+
+
+			<!-- RESEARCH HIGHLIGH 2 -->
+
+			<div class="container-text pt-6">
+
+				<div class="kicker ">Synthesis</div>
+				<div class="second-kicker">
+					<h4>What matters when we browse the transaction details?</h4>
+				</div>
+
+				<!-- <h4 class=" mt-6">Synthesis & Clustering</h4> -->
+				<p class="mt-2 mb-">To know more about the details about screens and task flows. We extracted two key
+					screens (<span class="p-b">Dashboard & TXN Details page</span>) and let users give feedback.</p>
+
+			</div>
+
+			<div class="container pt">
+				<div class="product-img pt-6">
+					<img src="img/SC-synthesis.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">It's the first time I got a chance to meet with my
+						colleagues and Boss because of COVID, Sep 2020, crazy time).</p>
+				</div>
+			</div>
+
+			<div class="container-text ">
+
+				<p class="mt-5 mb-">We took the Transaction Details page as an example to show the patterns. And then
+					let them try to list out the feed they want to see <span class="p-b">priority high to low</span>.
+				</p>
+
+				<div class="product-img pt-6">
+					<img src="img/SC-priority.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">The old version of the Transaction Details Page.</p>
+				</div>
+				<h6 class=" mt-4 ">Some initial patterns came out:</h6>
+
+
+				<div class="product-img pt-6">
+					<img src="img/SC-keys.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">What users want to see on the Transaction details page.</p>
+				</div>
+				<p class="mt-2 mb-">This cart sorting shows that the user would like to know the most is the overview of
+					the transaction as well as the payment status, followed by the payment account info and payor &
+					payee info. It"s extremely helpful to group information to the next step.</p>
+			</div>
+
+		</section>
+
+
+
+
+
+		<hr class="pt-0 pb-0 mt-0 mb-0">
+
+
+
+		<section id="design" class="bg-white">
+			<div class="container-text pt-6 pb-6">
+				<div class="kicker ">Design</div>
+				<div class="second-kicker">
+					<h4>Time to transform insights into solutions.</h4>
+				</div>
+
+				<!-- <h4 class="" >5. Design & Test</h4> -->
+				</p>
+				<div class="product-img pt-6">
+					<img src="img/SC-process-design.png" alt="" class="center-100">
+				</div>
+				<p class="mt-2 mb-">We created a long list of ideas for research insights and design patterns to
+					explore. Like:</p>
+				<ul class="mt-4 ">
+					<li>
+						<p>
+							Should account selector be on the top as a full-width widget of use column grid?
+						</p>
+					</li>
+					<li>
+						<p>
+							Should payment-related screens have a progress indicator?
+						</p>
+					</li>
+					<li>
+						<p>
+							How does the success message appearance be most reasonable for users?
+
+						</p>
+					</li>
+				</ul>
+			</div>
+
+
+			<div class="container-text">
+				<h6 class=" mt-5 ">Some Initial Ideas</h6>
+				<p class="mt-2 mb-">We take the research insights and patterns to the whiteboard and markers to
+					brainstorm and explore some ideas and layouts.</p>
+
+				<div class="product-img pt-6">
+					<img src="img/SC-rough.png" alt="" class="center-100">
+					<p class="footer mt-3 pb-4 text-center">Some rough sketches.</p>
+				</div>
+
+				<h6 class=" mt-5 ">Level up to Digital Mid-Fidelity Wireframes</h6>
+				<p class="mt-2 mb-2">We moved out paper-pen sketches into digital wireframes to show the team and
+					testers, designing each to give an overall feeling about the screens.
+				</p>
+			</div>
+			<div class="container-950">
+				<div class="product-img pt-6">
+					<img src="img/SC-mid.png" alt="" class="center-100">
+				</div>
+			</div>
+			<div class="container-text">
+				<p class="footer mt-3 pb-4 text-center">Mid-Fi wireframes, despite there, is still a distance getting
+					there, our team and testers are getting more interested in the coming product.</p>
+			</div>
+
+
+
+			<div class="container-text">
+				<h6 class=" mt-5 ">Hi-fidelity Wireframes, 4 Rounds of Usability Testing</h6>
+				<p class="mt-2 mb-">As we keep design, test & iterate, We leveraged our wireframes to high-fidelity to
+					make users feel like using the real app and get feedback, sometimes users wouldn't focus or easy to
+					miss if the wireframes are too sketchy.
+				</p>
+			</div>
+			<div class="container-950">
+				<div class="product-img pt-6">
+					<img src="img/SC-high.png" alt="" class="center-100">
+					<p class="footer mt-3 pb-4 text-center">Design progression.Desktop, tablet & mobile.</p>
+				</div>
+			</div>
+			<div class="container-text">
+				<p class="mt-5	 mb-">We continued testing, tweaking, and improving until testers were able to complete
+					all tasks smoothly & quickly.
+				</p>
+				<div class="product-img pt-2 pb-6">
+					<img src="img/SC-NO.png" alt="" class="center-100">
+					<p class="footer mt-3 pb-4 text-center">Process numbers.</p>
+				</div>
+			</div>
+
+		</section>
+
+
+		<hr class="pt-0 pb-0 mt-0 mb-0">
+
+		<section id="highlights" class="bg- pb-6 pt-6">
+
+			<!-- <div class="container-950 " > -->
+			<div class="container-text">
+				<div class="kicker ">Highlights</div>
+				<div class="second-kicker">
+					<h4>Fresh, modern, and easy-to-use.</h4>
+				</div>
+				<p class="p-b-s color-grey-3 "> </p>
+				<!-- <h4 class="" >Redesign Highlights</h4> -->
+				<p class="p mt-3"></p>
+			</div>
+			<div class="container-950">
+				<div class="product-img pt-6">
+					<img src="img/SC-highlight1.png" alt="" class="center-100">
+				</div>
+			</div>
+			<div class="container-text">
+				<div class="row row-gap pt-5 pb-">
+					<div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+						<p class="p-b">Current</p>
+						<ul class="mt-4 ">
+							<li>
+								<p>
+									Sent & Receive graphs use a white background, latest transactions use canvas
+									background.
+								</p>
+							</li>
+							<li>
+								<p>
+									Columns of TXN status in each graph are not displayed completely.
+								</p>
+							</li>
+						</ul>
+					</div>
+					<div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 ml-5-l">
+						<p class="p-b">Redesigned</p>
+						<ul class="mt-4 ">
+							<li>
+								<p>
+									Add all core status to display in graphs with matched brand color palate.
+								</p>
+							</li>
+							<li>
+								<p>
+									Apply our new consistent table list style throughout the web app.
+								</p>
+							</li>
+							<li>
+								<p>
+									Add memo of transactions to help users identify payments quickly.
+								</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+
+
+
+			<div class="container-text pt-6">
+				<h6 class=" mt-5 ">Single Payment Form: From Plain to Structured</h6>
+			</div>
+			<div class="container-950">
+				<div class="product-img pt-6">
+					<img src="img/SC-highlight2.png" alt="" class="center-100">
+				</div>
+				<div class="container-text">
+					<div class="row row-gap pt-5 pb-">
+						<div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+							<p class="p-b">Current</p>
+							<ul class="mt-4 ">
+								<li>
+									<p>
+										Inputs are of different sizes and colors, file upload area is the same height as
+										inputs.
+									</p>
+								</li>
+								<li>
+									<p>
+										CTA buttons are full width on the desktop.
+									</p>
+								</li>
+								<li>
+									<p>
+										Account selector is blended in the canvas background.
+									</p>
+								</li>
+							</ul>
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 ml-5-l">
+							<p class="p-b">Redesigned</p>
+							<ul class="mt-4 ">
+								<li>
+									<p>
+										Form inputs are now as well as the whole page follows 12 columns grid, it's more
+										organized and easy to adapted different screen size.
+									</p>
+								</li>
+								<li>
+									<p>
+										The file upload area has a larger space, icon, and support message to encourage
+										users to add attachments correctly.
+									</p>
+								</li>
+								<li>
+									<p>
+										Payment account selector has bank icon, highly visualized card style with better
+										information hierarchy.
+									</p>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+
+
+
+			<div class="container-text pt-6">
+				<h6 class=" mt-5 ">Transaction Details: From Lines to Cards</h6>
+			</div>
+			<div class="container-950">
+				<div class="product-img pt-6">
+					<img src="img/SC-highlight3.png" alt="" class="center-100">
+				</div>
+				<div class="container-text">
+					<div class="row row-gap pt-5 pb-">
+						<div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+							<p class="p-b">Current</p>
+							<ul class="mt-4 ">
+								<li>
+									<p>
+										Lack of visual hierarchy of payment details. Large empty space above the fold
+										line, sender and recipient information is not easy to browse.
+									</p>
+								</li>
+								<li>
+									<p>
+										No functionality to help users to track payment status history.
+									</p>
+								</li>
+								<li>
+									<p>
+										Payment account information is not displayed on the page.
+									</p>
+								</li>
+							</ul>
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 ml-5-l">
+							<p class="p-b">Redesigned</p>
+							<ul class="mt-4 ">
+								<li>
+									<p>
+										Reorganize the page into four sections(priority top to bottom): Payment info,
+										Payment tracker, Payor & Payee info, and Payment account info.
+									</p>
+								</li>
+								<li>
+									<p>
+										Applied new design system with colors, components, and spacing to use space
+										rationally.
+									</p>
+								</li>
+								<li>
+									<p>
+										Add expandable payment tracker to show the current status and the history which
+										helps users to get full control of their payment.
+									</p>
+								</li>
+								<li>
+									<p>
+										Use column grid system and card style components to display a clean and
+										easy-browse layout.
+									</p>
+								</li>
+
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<!-- TAKEAWAYS -->
+
+		<section id="reflection">
+			<div class="container-max bg-white">
+				<div class="container-text pt-6 pb-6">
+					<!-- <h4>Reflections</h4> -->
+					<div class="kicker ">Reflections</div>
+					<div class="second-kicker">
+						<h4>What did I learn from this experience?</h4>
+					</div>
+					<p class="mt-2 p-b color-snapcheck">1. Well planned schedule and structure when WFH </p>
+					<p class="mt-3 mb-2">This is my first virtual project, which started in the middle of the global
+						pandemic. Three designers, 2 engineers, product owners, we only see each other in person two
+						times during the entire process. We communicate every day if needed, we scheduled stand-up
+						meetings every morning via google meet, weekly design review meetings on Friday to summerize
+						this week and set a goal for the coming next, we organized clear file structure in Figma, slab
+						.etc. This all helps us to keep productive when we are all working from home.</p>
+					<p class="mt-4 p-b color-snapcheck">2. Deep understand of the project scope and keep in mind.</p>
+					<p class="mt-3 mb-6">At the kick-off meeting of this project, we did not quite sure what needs to be
+						improved, what needs to keep the same at the current state, after research and gathered
+						information, then we decide to keep our focus point on the TRANSFORMATION to card style
+						information grouping. That goal is important, especially in a certain short of time, as the
+						agile design process, if we want to make everything perfect and deploy, it makes take forever.
+						Design, test, validate, improve, test, validate, this keeps the product continue moving forward.
+					</p>
+				</div>
+			</div>
+		</section>
+
+
+		<!-- MORE PROJECTS -->
+
+		<!-- <hr class="t-6 mb-" > -->
+
+		<section id="more-projects">
+			<div class="container-950">
+
+				<p class="p-l text-center pt-6">More Projects</p>
+
+				<div class="row row-gap pt-5 pb-">
+
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-4">
+                        <a href="miles2.html" target="">
+                            <div class="project-hover">
+                                <div class="case-card pt-4"
+                                    style="background: linear-gradient(90deg,rgba(209, 217, 253, 1) 0%, rgba(205, 255, 221, 1) 100%);">
+                                    <div class="case-info">
+                                        <h6 class="pt-2  text-center ">Miles Reward Feed</h6>
+                                        <p class="p-s p-  text-center color-grey-5">Product Design | Mobile App</p>
+                                    </div>
+                                    <div class="case-img ">
+                                        <img src="img/MI2/MI2-thumb1.png" class="pt- pl- center-100
+								 	" alt="miles_feed_thumb">
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-4">
+                        <a href="miles.html" target="">
+                            <div class="project-hover">
+                                <div class="case-card pt-4" style="background: #D9F2E1;">
+                                    <div class="case-info">
+                                        <h6 class="pt-2 mb- text-center">Miles Trip Management</h6>
+                                        <p class="p-s  text-center color-grey-5">UX Design | Mobile App</p>
+                                    </div>
+                                    <div class="case-img ">
+                                        <img src="img/MI-thumb4.png" class="pt- pl- center-100" alt="miles_thumb">
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+				</div>
+			</div>
+		</section>
+
+		<div class="back-to-top-wrapper">
+			<a href="#top" class="back-to-top-link" aria-label="Scroll to Top">
+				<img src="img/chevron-up-black.svg" alt="" style="padding-bottom: 0.25em;">
+			</a>
+		</div>
+
+	</main>
+
+
+	<!-- FOOTER -->
+
+	<footer class="text-center mt-6">
+		<p class="footer text-center pt-6 pb-5">© 2025 Jing 💜 🐕‍🦺.</p>
+	</footer>
+
+
+	<script>
+
+
+
+
+
+		// fetch('https://api.unsplash.com/photos/random/?count=5&client_id=52d8369eb3e2576a5f5b6423865e074e9c7045761bff1ac5664ff3e0bdb57a1d') 
+		//   .then(response => response.json())
+		//   .then(data => {
+		//     data.forEaach(function(image, i) {
+		//       document.querySelector("#slide-" + (i+1)).innerHTML = `
+		//         <img src="${image.urls.regular}" alt="">
+		//         <p class="author-info">
+		//           <a href="${image.links.html}?utm_source=slider-thing&utm_medium=referral&utm_campaign=api-credit">Photo by ${image.user.name}</a> on <a href="https://unsplash.com/">Unsplash</a>
+		//         </p>
+		//       `;
+
+
+	</script>
+
+</body>
+
+</html>

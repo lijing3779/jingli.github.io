@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/grid.css">
+	<link rel="stylesheet" href="https://use.typekit.net/zyp5pkh.css">
+	<link rel="preconnect" href="https://fonts.gstatic.com">
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+		rel="stylesheet">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap"
+		rel="stylesheet">
+	<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+	<title>Miles Trip Mangement - Jing Li</title>
+	<script src="js/sidenav.js"></script>
+	<script src="js/slides.js"></script>
+	<script src="js/topbar.js"></script>
+</head>
+
+<body>
+
+	<div class="header">
+		<div class="progress-container">
+			<div class="progress-bar" id="myBar" style="background: #"></div>
+		</div>
+	</div>
+
+	<header class="navbar" style="background-color: ;" id="top">
+		<div class="container-nav flex-parent flex-wrap">
+
+			<div class="flex-child ">
+				<a href="index.html">
+					<img src="img/logo-name.svg" class="logo">
+				</a>
+			</div>
+
+			<input type="checkbox" class="hidden" id="nav-menu">
+			<label for="nav-menu" style="">
+				<img src="img/menu.svg" alt="">
+			</label>
+
+			<nav class="nav nav-tabs flex-none ">
+				<ul class="color-grey-3">
+					<li><a href="index.html">
+							<p class="p- ">Work</p>
+						</a></li>
+
+					<li><a href="about.html">
+							<p class="p- ">About</p>
+						</a></li>
+					<li><a href=" https://drive.google.com/file/d/1qgL5K1CNeyF_Dqw8vbQFWYK6vqGQyzKB/view?usp=sharing"
+							target="_blank">
+							<p class="p ">Resume</p>
+						</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+
+	<main>
+
+		<!-- fixed side nav -->
+
+		<div class="fixed-sidenav" id="sidenav">
+			<a href="#problem" class="nav-item">
+				<p class="ml-3">Problem</p>
+			</a>
+			<a href="#understand" class="nav-item">
+				<p class="ml-3">Understand</p>
+			</a>
+			<a href="#research" class="nav-item">
+				<p class="ml-3">Research</p>
+			</a>
+			<a href="#goals" class="nav-item">
+				<p class="ml-3">Goals</p>
+			</a>
+			<a href="#design" class="nav-item">
+				<p class="ml-3">Design</p>
+			</a>
+		</div>
+
+
+
+
+		<section style="background-color: E9E5FD; padding-top: 1px;" id="hero">
+			<div class="container-950">
+
+				<div class="text-center mt-5">
+					<h2 class="pt-4">Miles Trip Mangement</h2>
+					<p class="mt-3">Manage trips and get better rewarded.
+					</p>
+				</div>
+
+				<div class="pt-2 hero-image">
+					<img src="img/MI-hero.png" class="hero-image pt-5" alt="">
+				</div>
+
+			</div>
+		</section>
+
+		<section id="intro">
+			<div class="container-text">
+				<div class="row row-gap mb-6">
+					<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mt-6">
+
+						<!-- <h6 class="">Overview</h6> -->
+						<!-- <div class="kicker">Overview</div> -->
+						<p class="p-b-l">Overview</p>
+
+						<p class=" mt-3">Miles is a universal rewards app empowering anyone to earn miles automatically
+							for all forms of travel and commute. </p>
+						<p class="pb-2 mt-2" style="margin-bottom: 2em;">The goal of the project is to redesign the iOS
+							app of Miles - Trips. I wanted to provide a better experience for split trips. I designed
+							solutions considering the impact on user acquisition, retention, engagement, and other
+							attributes.</p>
+					</div>
+
+					<div class="col-xs-6 col-sm-6 col-md-4 col-lg-2  ">
+						<p class="p-b  mb-0">Timeline</p>
+						<!-- <p class="p-s ml-0 mt-1" >7 Days</p> -->
+						<p class="p-s ml-0 mt-1">May 2021</p>
+						<p class="p-s ml-0 mt-1"></p>
+					</div>
+					<div class="col-xs-6 col-sm-6 col-md-4 col-lg-3  ">
+						<p class="p-b mb-0">Role</p>
+						<p class="p-s mt-1">User research</p>
+						<p class="p-s mt-1">Interaction design</p>
+						<p class="p-s mt-1">Visual design</p>
+					</div>
+					<div class="col-xs-6 col-sm-6 col-md-4 col-lg-3  ">
+						<p class="p-b  mb-0">Team</p>
+						<p class="p-s ml-0 mt-1">Individual Project</p>
+
+					</div>
+
+					<div class="col-xs-6 col-sm-6 col-md-4 col-lg-3  ">
+						<p class="p-b mb-0">Methods</p>
+						<p class="p-s mt-1">Persona</p>
+						<p class="p-s mt-1">Competitive Analysis</p>
+						<p class="p-s mt-1">A/B Testing</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<hr class="mt-6 mb-0">
+
+		<section id="problem">
+
+			<div class="container-max ">
+
+				<div class="container-text pt-6">
+
+
+					<div class="kicker mt-6">Problem</div>
+
+					<div class="second-kicker">
+						<h4>How do we reward a multi-mode trip?</h4>
+					</div>
+
+					<div class="row row-gap mb-6 mt-5 ">
+						<div class="col-xs-12 col-sm-12 col-md-12 col-lg-4  pr-4-l ">
+							<h2>🖇️</h2>
+							<h6>Difficulty of split & merge trips</h6>
+							<p class="p-s pt-2">Feel frustrated when the trip history is not accurate and no way to
+								adjust</p>
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-12 col-lg-4  pr-4-l ">
+							<h2>📍</h2>
+							<h6>Limited info for trip details</h6>
+							<p class="p-s pt-2">No way to enlarge the map to see the route & points breakdown</p>
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-12 col-lg-4  pr-4-l ">
+							<h2>🧐</h2>
+							<h6>Interface & icons confusion</h6>
+							<p class="p-s pt-2">Icons hidden with the trip filters, similar interfaces cause confusion
+							</p>
+						</div>
+					</div>
+
+
+					<div class="kicker  mt-6 pb-6">Solution</div>
+
+					<div class="row row-gap mb-6 text-center">
+
+						<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 pt-6-l ml-5-l display-mobile">
+							<h4 class="">Split one journey into multiple trips</h4>
+						</div>
+
+						<div class="col-xs-12 col-sm-12 col-md-6 col-lg-5 mt- ml-5-l ">
+							<div class="product-img pt-5 ">
+								<img src="img/MI-split.gif" alt="" class="  gif prototype" style="height: 500px; ">
+							</div>
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-12 col-lg-1 mt-">
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 pt-6-l ml-5-l display-desktop">
+							<h4 class="">Split one journey into multiple trips</h4>
+						</div>
+
+
+						<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 pt-6-l ml-5-l mt-6 ">
+							<h4 class="">Merge multiple trips into one journey.</h4>
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-12 col-lg-1 pt-6">
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-6 col-lg-5 mt- ml-5-l pt-6">
+							<div class="product-img pt-5 ">
+								<img src="img/MI-merge.gif" alt="" class="  gif prototype" style="height: 500px;">
+							</div>
+						</div>
+
+					</div>
+
+
+
+
+
+					<div class="kicker mt-6">Context</div>
+					<p class="">To understand Mile’s product goals and business strategy, I read an interview with
+						PhocusWire. According to the article, Miles aims to accompany the users for every trip they make
+						in the physical world, seamlessly awarding them miles without requiring any action on their
+						part. By researching about the company, I was able to learn Mile’s user base and business &
+						design goals.</p>
+					<p class="mt-2 mb-">To understand the context, first, </p>
+
+
+					<h6 class=" mt-4 ">what is a multi-mode trip?</h6>
+
+					<div class="product-img pt-6 ">
+						<img src="img/MI-3-in-one.png" alt="" class="center-100 ">
+					</div>
+
+					<p class="p mt-6 ">Let's take a real-world example:</p>
+					<ul class="">
+						<li>
+							<p>I ride a bike from home to the Caltrain Station.</p>
+						</li>
+						<li>
+							<p>Then I commute from San Jose to SF where my office is in city.</p>
+						</li>
+						<li>
+							<p>Finally, I walk from the station to the office building.</p>
+						</li>
+					</ul>
+					<p class="pb-6 mt-4 ">Combined <span class="p-b">Bike</span>, <span class="p-b">Metro</span>, and
+						<span class="p-b">Walk</span>.
+					</p>
+
+
+				</div>
+
+
+			</div>
+
+			<div class="bg-w pt-6 pb-6">
+
+				<div class="container-text ">
+					<div class="kicker">Current Experience</div>
+					<div class="second-kicker">
+						<h4>When I browsed through the app, I felt excited & confused.</h4>
+					</div>
+					<p class=" ">The trips section in the list and the action items in each trip card were not clear and
+						engaging to manage. Miles offers a trip mode button on the top left corner of each card, as a
+						quick action to change trip mode, but for me, it was not easy to find especially when we add
+						more actions as split and merge.</p>
+
+					<div class="product-img pt-5 ">
+						<img src="img/MI-current.png" alt="" class="center-100 ">
+					</div>
+
+					<p class="footer mt-2 pb-5 text-center">**This is a version of May 18 when I started the challenge
+					</p>
+
+
+
+
+
+					<h6 class="mt-6 pb-4">App store reviews</h6>
+
+					<p class=" ">While research our users’ reviews from the app store, Users were having complaints
+						about the following:</p>
+
+					<ol class=" mt-2 ">
+						<li>
+							<p>Difficult to count <span class="p-b">miles </span>or record <span class="p-b">trips
+									accurately</span>. - Most Complained.
+							</p>
+						</li>
+						<li>
+							<p>Doesn't count a <span class="p-b">short walk</span> when combined with a long drive which
+								causes them to <span class="p-b">lose triple points</span>.
+							</p>
+						</li>
+					</ol>
+
+
+					<div class="product-img pt-5 ">
+						<img src="img/MI-appreview.png" alt="" class="center-100 ">
+					</div>
+
+					<p class="pt-6 ">Now I have the Hypothesis is:</p>
+
+					<h3 class="pt-6 pb-6 text-center" style="color: #47742C; font-weight: 300;">Users have difficulty
+						<span style="color: #10AF42; font-weight: 800;">counting and recording their trips</span> with
+						accurate trip modes.
+					</h3>
+
+				</div>
+
+			</div>
+		</section>
+
+		<hr class="pt-0 pb-0 mt-6 mb-0">
+
+
+		<section id="understand" class="bg- pb-6">
+			<div class="container-text pt-6">
+
+				<div class="kicker">Understand</div>
+				<div class="second-kicker">
+					<h4>How is the experience failed?</h4>
+				</div>
+
+				<p class="p mt-">To test my hypothesis, and get a deeper understanding of the problem, How is the
+					experience failed?</p>
+
+
+
+				<h6 class="mt-6 pb-4">Qualitative Research</h6>
+
+				<p class="p mt-">Referred 5 to my friends who have similar behaviors about trips to install Miles and
+					asked them to freely browse and track using the app. Most of the test participants haven't heard of
+					Miles, but very interested in the rewards and the business. After this, I created a persona John to
+					represent our target user’s demographics, needs, and pain points.
+				</p>
+				<div class="product-img pt-5">
+					<img src="img/MI-persona.png" alt="" class="center-100">
+					<p class="footer mt-2 pb-4 text-center">Meet our persona, John</p>
+				</div>
+
+
+
+
+				<div class="see-example-2 mt-6">
+					<h6 class=" mt-4 ">Contextual observation</h6>
+					<p class="mt-2 mb-">A lot of them were so surprised by the variety of types of rewards and coupons
+						especially the donations that Miles offers. At the end of the test, I asked them how and which
+						part of the experience they feel bad about. and other findings.</p>
+					<div class="product-img pt-4 pb-4">
+						<img src="img/MI-map.png" alt="" class="center-100">
+					</div>
+
+
+				</div>
+
+				<!-- <div class="see-example-3 mt-6">
+				<h6 class=" mt- ">Problem findings</h6>
+				<p class="mt-2 mb-">The testing result shows that users couldn’t manage their trips successfully with the current functionalities while the accuracy of the users' travel mode and miles counting could be considered to be improved for now.</p>
+
+				<div class="row row-gap mb-6 mt-5 ">
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 mt-4 mr-3-l " >
+						<div class="product-img pt-4"> 	
+						 	<img src="img/MI-findings.png" alt="" class="pb-5 center-100">
+						</div>
+					</div>
+					<div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 mt-4 ml-3-l  " style="text-align: right;" >
+						<p class="color-miles pt-4"> 1 </p>
+						<p class="color-miles pt-4"> 2 </p>
+						<p class="color-miles pt-4"> 3 </p>
+						<p class="color-miles pt-4"> 4 </p>
+					</div>
+					<div class="col-xs-11 col-sm-11 col-md-5 col-lg-5 mt-4  " >
+						<p class="p pt-4">The difficulty of split & merge trips</p>
+						<p class="p pt-4">Limited information for trip details</p>
+						<p class="p pt-4">UI & icons confusion</p>
+						<p class="p pt-4">Want to see break down of rewards</p>
+					</div>
+				</div>
+
+				<ul class="">
+					<li><p>Most users complained about they would like an easy way to browse and manage their trips by change, split or merge.</p></li>
+					<li><p>Users don’t have a trip details page to enlarge the map to see the route & points breakdown which is a chance users get encouraged to try outdoor activities and public transportation because they could earn double or triple miles!</p></li>
+				</ul>
+			</div> -->
+
+			</div>
+		</section>
+
+		<hr class="pt-0 pb-0 mt-6 mb-0">
+
+
+
+		<section id="research" class="bg- pb-6">
+
+			<div class="container-text pt-6">
+				<div class="kicker">Research</div>
+				<div class="second-kicker">
+					<h4>I wonder how other platforms do with trip-related experiences?</h4>
+				</div>
+
+				<p class="mt-2 mb-">VAVA Dash, my own choice of my car’s dashcam, which to me offers simple and clear
+					trip sections to view.</p>
+				<p class="mt-2 mb-">And others enterprises like Lyft which has a well-structured trip list and details.
+				</p>
+				<p class="mt-2 mb-">Google map, of course, has a powerful route plan and edit experience. I got a lot of
+					inspirations to try in the next phase of researching competitors.</p>
+
+				<!-- SLIDESSHOW -->
+				<div class="mt-5 slide">
+					<img class="mySlides center-100" src="img/MI-competitive1.png">
+					<img class="mySlides center-100" src="img/MI-competitive2.png">
+					<img class="mySlides center-100" src="img/MI-competitive3.png">
+					<img class="mySlides center-100" src="img/MI-competitive4.png">
+				</div>
+
+
+			</div>
+
+
+		</section>
+
+		<hr class="pt-0 pb-0 mt-6 mb-0">
+
+		<section id="goals" class="bg- pb-6">
+
+
+
+			<div class="container-text pt-6">
+				<div class="kicker">Goals</div>
+				<div class="second-kicker">
+					<h4>Set project goals and potential solutions.</h4>
+				</div>
+				<p class="mt- mb-">So next step would be to clarify the goals, opportunities, and constraints of the
+					project.</p>
+
+				<!-- <h6 class=" mt-6 ">Design goal</h6> -->
+
+				<div class="mt-6" style="background-color:#F6F6F6;">
+					<h3 class="pt-6 pb-6 text-center" style="color: #47742C; font-weight: 300;">Improve the <span
+							style="color: #10AF42; font-weight: 800;">trip splitting and merging experience </span>by
+						making the trip list and details <span style="color: #10AF42; font-weight: 800;">more
+							engaging</span> to users. </h3>
+
+				</div>
+
+
+
+
+				<h6 class=" mt-6 ">Design Opportunities</h6>
+
+				<div class="row row-gap mb-6 mt-5 ">
+					<div class="col-xs-12 col-sm-12 col-md-12 col-lg-4  mr-3-l ">
+						<h2>✂️</h2>
+						<h4>Split</h4>
+						<ol>
+							<li>
+								<p class="p-s">Feel frustrated when the trip history is not accurate and there’s no
+									split option available to adjust.</p>
+							</li>
+							<li>
+								<p class="p-s">Want to choose accurate modes for multiple trips.</p>
+							</li>
+						</ol>
+					</div>
+					<div class="col-xs-12 col-sm-12 col-md-12 col-lg-4  mr-3-l ">
+						<h2>🔗</h2>
+						<h4>Merge</h4>
+						<ol>
+							<li>
+								<p class="p-s">Want to combine trips into one journey.</p>
+							</li>
+							<li>
+								<p class="p-s">Difficult to merge and adjust to correct mode.</p>
+							</li>
+						</ol>
+					</div>
+					<div class="col-xs-12 col-sm-12 col-md-12 col-lg-4  mr-3-l ">
+						<h2>✨</h2>
+						<h4>Trip Details</h4>
+						<ol>
+							<li>
+								<p class="p-s">Want to know more about the trip.</p>
+							</li>
+							<li>
+								<p class="p-s">Hard to know the rewards breakdown of 3-in-one trips.</p>
+							</li>
+						</ol>
+					</div>
+				</div>
+
+				<h6 class="mt-6 pb-4">Constraints</h6>
+
+				<p class=" ">For a mature launched product, we need to stay close with our existing design system and
+					make a consistent design with other sections.</p>
+				<div class="product-img pt-6 ">
+					<img src="img/gif-consistent.gif" alt="" class="center-40 gif">
+				</div>
+
+
+				<p class="p mt-5 ">Possible solutions:</p>
+				<ul class="">
+					<li>
+						<p>Allow users to edit their trips in an actions list.</p>
+					</li>
+					<li>
+						<p>Offer detailed route and points breakdown by adding a details page.</p>
+					</li>
+				</ul>
+
+				<p class="p mt-5 ">Possible outcomes:</p>
+				<ul class="">
+					<li>
+						<p>Actions become more engaging; therefore, trips are easy to browse and adjust.</p>
+					</li>
+					<li>
+						<p>Remind users to provide feedback and check their miles status to enhance app loyalty.</p>
+					</li>
+				</ul>
+
+		</section>
+
+		<hr class="pt-0 pb-0 mt-6 mb-0">
+
+
+		<section id="design" class="">
+
+			<div class="container-max pb-6" style="background-color:#ffffff;">
+
+				<div class="container-text pt-6">
+
+					<div class="kicker">Design</div>
+
+					<div class="second-kicker">
+						<h4>Take insights into visual exploration & execution.</h4>
+					</div>
+
+					<p class="">With the findings and insight from research, the next step is to develop ideas and
+						visualize the design solutions.</p>
+
+
+					<h6 class="mt-6 pb-4">Brainstorming & Sketching</h6>
+
+					<p class=" ">I started with brainstorming and sketching. As part of my design process, I usually
+						write down the findings that I got from the User Research (Needs and Frustrations) and organize
+						them so that I could prioritize the lists of functions/ features that should be redesigned. </p>
+
+					<div class="row row-gap mb-6 mt-5 ">
+						<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 mt-4 mr-3-l ">
+							<div class="product-img pt-4">
+								<img src="img/MI-sketch2.png" alt="" class="pb-5 center-100">
+							</div>
+						</div>
+						<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 mt-4 ml-3-l  " style="text-align: right;">
+							<div class="product-img pt-4">
+								<img src="img/MI-sketch.png" alt="" class="pb-5 center-100">
+							</div>
+						</div>
+					</div>
+
+
+					<h6 class="mt-6 pb-4">Mid-fidelity wireframes</h6>
+					<p class=" ">Some pages show medium-fidelity wireframes. With these, I could quickly develop my idea
+						to prototype and get tested. User testing matters at every stage of the design process, because
+						we are user-centered. It helps me to either choose a design direction or improve ideas.</p>
+					<div class="product-img pt-5">
+						<img src="img/MI-mid.png" alt="" class="pb-5 center-100">
+					</div>
+
+
+					<div class="kicker mt-6">A/B Testing</div>
+					<p class="pt- ">In order to make the trip details and actions(split & merge) more engaging to users,
+						I came up with the idea of adding an action list including <span class="p-b">User testing
+							matters at every stage of the design process, because we adjust trip mode trip mode, split
+							trip, and merge trips</span>. It will help users better manage their trips. I explored
+						adding the idea to the existing screens and narrowed it down to two versions.</p>
+
+
+
+					<h6 class="mt-6 pb-2">Variation of showing trip history and choosing the edit options.</h6>
+					<div class="product-img pt-5">
+						<img src="img/MI-a.png" alt="" class="pb-5 center-100">
+					</div>
+					<div class="product-img pt-5">
+						<img src="img/MI-b.png" alt="" class="pb-5 center-100">
+					</div>
+
+					<h6 class="mt-6 pb-2">I decided to go with version one.</h6>
+				</div>
+
+				<div class="container-950">
+					<div class="product-img pt-5">
+						<img src="img/MI-dicision.png" alt="" class="pb- center-100">
+					</div>
+					<div class="container-text">
+						<div class="row row-gap pt-5 pb-">
+							<div class="col-xs-12 col-sm-12 col-md-4 col-lg-5">
+								<p class="p-b">Current</p>
+								<ul class="mt-4 ">
+									<li>
+										Trips display as cards list in the trip section.
+									</li>
+									<li>
+										Internal messages or ads to encourage user travels.
+									</li>
+									<li>
+										Mode filters are kinda hidden as an icon on the top left.
+									</li>
+								</ul>
+							</div>
+							<div class="col-xs-12 col-sm-12 col-md-8 col-lg-7 ml-5-l">
+								<p class="p-b">Redesigned</p>
+								<ul class="mt-4 ">
+									<li>
+										Trips are summarised in the past trips list.
+									</li>
+									<li>
+										New details page to enlarge the map route to visualize the trip history with
+										mode details.
+									</li>
+									<li>
+										Modes are visualized added to the upper category bar like browse by trip mode.
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="container-text pt-6">
+				<h6 class="mt- pb-2">Get back to John’s scenarios.</h6>
+
+
+
+				<div class="product-img pt-5">
+					<img src="img/MI-flow1.png" alt="" class="pb-6 center-100">
+				</div>
+				<div class="row row-gap mb-6">
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-5 mt-">
+						<iframe style="border: px solid rgba(0, 0, 0, 0.1);"
+							src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FncPIOnwRA5Oghsw5WpqKUy%2FMiles%3Fpage-id%3D76%253A0%26node-id%3D76%253A376%26viewport%3D881%252C445%252C0.29057154059410095%26scaling%3Dscale-down"
+							allowfullscreen frameborder="0" width="375" height="812"></iframe>
+
+						<!-- <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/proto/ncPIOnwRA5Oghsw5WpqKUy/Miles-split?page-id=0%3A1&node-id=35-4&node-type=frame&viewport=-956%2C-6677%2C0.51&scaling=scale-down&content-scaling=fixed&starting-point-node-id=35%3A4&embed-host=share" allowfullscreen></iframe> -->
+					</div>
+					<div class="col-xs-12 col-sm-12 col-md-12 col-lg-1 mt-">
+					</div>
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-5 pt-6-l ml-5-l">
+						<h6 class="">Improvement</h6>
+						<ul class="mt-4 ">
+							<li>
+								Allow users to edit their trips in an actions list.
+							</li>
+							<li>
+								Help users to select a trip edit option and choose stops & modes to update miles earned
+								more bonus.
+							</li>
+							<li>
+								Reduce the frustration of users having no way to adjust their trips if trip records are
+								not accurate.
+							</li>
+						</ul>
+						<a
+							href="https://www.figma.com/proto/ncPIOnwRA5Oghsw5WpqKUy/Miles?page-id=0%3A1&node-id=35%3A4&viewport=-653%2C-6520%2C0.5&scaling=scale-down">
+							<img src="img/icon-left-hero.svg" alt="down-icon">
+							<button class="button-underline">Try split a trip</button>
+						</a>
+					</div>
+				</div>
+
+				<div class="product-img pt-6">
+					<img src="img/MI-flow2.png" alt="" class="pb-6 center-100">
+				</div>
+
+
+				<div class="row row-gap mb-6">
+
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-5 mt-">
+						<iframe style="border: 0px solid rgba(0, 0, 0, 0.1);" width="375" height="812"
+							src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2Fso8wJGyMTm35gv7AX71seN%2FMiles-merge%3Fpage-id%3D0%253A1%26node-id%3D1%253A2330%26viewport%3D752%252C428%252C0.22241902351379395%26scaling%3Dscale-down"
+							allowfullscreen></iframe>
+					</div>
+					<div class="col-xs-12 col-sm-12 col-md-12 col-lg-2 mt-">
+					</div>
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-5 pt-6-l">
+						<h6 class="">Improvement</h6>
+						<ul class="mt-4 ">
+							<li>
+								Help users to browse trip details, select multiple trips to merge into a single journey,
+								and update trip mode.
+							</li>
+							<li>
+								Offer detailed route and points breakdown by adding a details page.
+							</li>
+							<li>
+								Remind users to provide feedback and check their miles status to enhance app loyalty.
+							</li>
+						</ul>
+						<a
+							href="https://www.figma.com/proto/ncPIOnwRA5Oghsw5WpqKUy/Miles?page-id=76%3A0&node-id=76%3A376&viewport=1273%2C616%2C0.5136328339576721&scaling=scale-down">
+							<img src="img/icon-left-hero.svg" alt="down-icon">
+							<button class="button-underline">Try merge trips</button>
+						</a>
+					</div>
+				</div>
+
+
+
+
+
+				<h6 class="pt-6 pb-2">Final deliverables with infographics.</h6>
+
+			</div>
+
+			<div class="container-950">
+				<div class="product-img pt-5">
+					<img src="img/MI-final.png" alt="" class="pb-6 center-100">
+				</div>
+			</div>
+			</div>
+		</section>
+
+
+		<section id="reflection">
+			<div class="container-max bg-white">
+				<div class="container-text pt-6 pb-6">
+					<div class="kicker ">Reflections</div>
+					<div class="second-kicker">
+						<h4>What did I learn from this experience?</h4>
+					</div>
+					<p class="mt-2 p color-">1. From this design challenge, I wanted to help users easily and
+						effectively manage the trips and get better rewarded. I thought by <span class="p-b">improving
+							the splitting and merging</span> experiences will improve the <span class="p-b">entire trip
+							experience</span> section and better <span class="p-b">interact with users</span> that
+						Miles's user base and goals. </p>
+					<p class="mt-4  color-">2. Having a better visualized of mode filters and providing a detailed
+						action list within each trip page could actually help users to browse and adjust their trips
+						that would lead to a next visit or interaction with other sections like home and account.</p>
+
+					<h6 class="pt-5 pb-">Next step</h6>
+					<p class="mt-3 mb-6">In the next step of my design process, I would like to do some user tests to
+						validate my solution. I want to test out if users quickly understand the purpose of the “Action
+						List” menu and find it helpful to manage the trips. Design is never-ending. So for my next
+						iteration, I want to implement the test result to help improve user’s splitting and merging
+						experience.</p>
+				</div>
+			</div>
+		</section>
+
+
+		<div class="back-to-top-wrapper">
+			<a href="#top" class="back-to-top-link" aria-label="Scroll to Top">
+				<img src="img/chevron-up-black.svg" alt="" style="padding-bottom: 0.25em;">
+			</a>
+		</div>
+
+
+
+		<!-- MORE PROJECTS -->
+
+		<!-- <hr class="mt-0 mb-" > -->
+
+		<section id="more-projects">
+			<div class="container-950">
+
+				<p class="p-l text-center pt-6">More Projects</p>
+
+				<div class="row row-gap pt-5 pb-">
+
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-4">
+                        <a href="miles2.html" target="">
+                            <div class="project-hover">
+                                <div class="case-card pt-4"
+                                    style="background: linear-gradient(90deg,rgba(209, 217, 253, 1) 0%, rgba(205, 255, 221, 1) 100%);">
+                                    <div class="case-info">
+                                        <h6 class="pt-2  text-center ">Miles Reward Feed</h6>
+                                        <p class="p-s p-  text-center color-grey-5">Product Design | Mobile App</p>
+                                    </div>
+                                    <div class="case-img ">
+                                        <img src="img/MI2/MI2-thumb1.png" class="pt- pl- center-100
+								 	" alt="miles_feed_thumb">
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+					<div class="col-xs-12 col-sm-12 col-md-6 col-lg-4">
+                        <a href="snapcheck.html" target="">
+                            <div class="project-hover">
+                                <div class="case-card pt-4" style="background: #FFEFD0;">
+                                    <div class="case-info">
+                                        <h6 class="pt-2 mb- text-center">SnapCheck</h6>
+                                        <p class="p-s text-center color-grey-5">UX UI | Saas | Web App</p>
+                                    </div>
+                                    <div class="case-img ">
+                                        <img src="img/SC-thumb2.png" class="pt- pl- center-100
+								 	" alt="snapcheck_thumb">
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+				</div>
+			</div>
+		</section>
+
+		<div class="back-to-top-wrapper">
+			<a href="#top" class="back-to-top-link" aria-label="Scroll to Top">
+				<img src="img/chevron-up-black.svg" alt="" style="padding-bottom: 0.25em;">
+			</a>
+		</div>
+
+	</main>
+
+
+	<!-- FOOTER -->
+
+	<footer class="text-center mt-6">
+		<p class="footer text-center pt-6 pb-5">© 2025 Jing 💜 🐕‍🦺.</p>
+	</footer>
+
+
+	<script>
+		var myIndex = 0;
+		carousel();
+
+		function carousel() {
+			var i;
+			var x = document.getElementsByClassName("mySlides");
+			for (i = 0; i < x.length; i++) {
+				x[i].style.display = "none";
+			}
+			myIndex++;
+			if (myIndex > x.length) { myIndex = 1 }
+			x[myIndex - 1].style.display = "block";
+			setTimeout(carousel, 4000); // Change image every 2 seconds
+		}
+
+
+	</script>
+
+
+</body>
+
+</html>
