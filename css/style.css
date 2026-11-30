@@ -2958,3 +2958,8 @@ ol li {
 	color: #007bff;
 	/* Highlight color for the current project */
 }
+/* Home page case cards: keep cards in the same row equal height,
+   with the screenshots pinned to the bottom (fixes uneven cards at tablet widths) */
+#works > a { display: block; height: 100%; }
+#works .case-card { height: 100%; display: flex; flex-direction: column; }
+#works .case-img { margin-top: auto; }
