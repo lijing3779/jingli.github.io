@@ -755,9 +755,6 @@ td:last-child {
   .intro p {
     margin-top: 0.76em;
   }
-  .nav {
-    padding-block: clamp(21px, 3.2vh, 28px);
-  }
   .hero {
     max-width: min(1360px, 150vh);
   }

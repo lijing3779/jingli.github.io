@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" id="top">
 
 <head>
 	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width">
-	<link rel="stylesheet" href="css/style.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="css/style.css?v=2">
 	<link rel="stylesheet" href="css/grid.css">
+	<link rel="preload" href="homepage/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+	<link rel="stylesheet" href="homepage/header.css" />
+	<script src="homepage/header.js" defer></script>
 	<link rel="stylesheet" href="https://use.typekit.net/zyp5pkh.css">
 	<link rel="preconnect" href="https://fonts.gstatic.com">
 	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
@@ -28,36 +31,26 @@
 		</div>
 	</div>
 
-	<header class="navbar" style="background-color: ;" id="top">
-		<div class="container-nav flex-parent flex-wrap">
-
-			<div class="flex-child ">
-				<a href="index.html">
-					<img src="img/logo-name.svg" class="logo">
-				</a>
-			</div>
-
-			<input type="checkbox" class="hidden" id="nav-menu">
-			<label for="nav-menu" style="">
-				<img src="img/menu.svg" alt="">
-			</label>
-
-			<nav class="nav nav-tabs flex-none ">
-				<ul class="color-grey-3">
-					<li><a href="index.html">
-							<p class="p- ">Work</p>
-						</a></li>
-
-					<li><a href="about.html">
-							<p class="p- ">About</p>
-						</a></li>
-					<li><a href=" https://drive.google.com/file/d/1qgL5K1CNeyF_Dqw8vbQFWYK6vqGQyzKB/view?usp=sharing"
-							target="_blank">
-							<p class="p ">Resume</p>
-						</a></li>
-				</ul>
-			</nav>
-		</div>
+	<header class="portfolio-header">
+	  <a class="brand" href="./">
+	    <img width="129" height="41" src="img/logo-name.svg" alt="Jing Li, Product Designer" />
+	  </a>
+	  <button type="button" class="menu" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+	    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18" /></svg>
+	    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5" /></svg>
+	  </button>
+	  <nav id="main-nav" aria-label="Portfolio">
+	    <a href="./#work">Work</a>
+	    <a href="./#about">About</a>
+	    <a href="https://drive.google.com/file/d/1qgL5K1CNeyF_Dqw8vbQFWYK6vqGQyzKB/view" target="_blank" rel="noopener noreferrer">Résumé</a>
+	  </nav>
+	  <a class="contact" href="mailto:lijing3779@gmail.com">
+	    <svg viewBox="0 0 24 24" aria-hidden="true">
+	      <rect x="3" y="5" width="18" height="14" rx="3" />
+	      <path d="m4 7 8 6 8-6" />
+	    </svg>
+	    Get in touch
+	  </a>
 	</header>
 
 

@@ -1,22 +1,3 @@
-const header = document.querySelector(".nav");
-const menu = header.querySelector(".menu");
-
-function setMenuOpen(open) {
-  header.classList.toggle("open", open);
-  menu.setAttribute("aria-expanded", String(open));
-}
-
-menu.addEventListener("click", () => setMenuOpen(!header.classList.contains("open")));
-document.addEventListener("click", (event) => {
-  if (!menu.contains(event.target)) setMenuOpen(false);
-});
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && header.classList.contains("open")) {
-    setMenuOpen(false);
-    menu.focus();
-  }
-});
-
 const symbol = (name) => '<svg aria-hidden="true" class="icon"><use href="#' + name + '"></use></svg>';
 const wordmark = '<span class="msword">MODESENS</span>';
 const partner = '<span class="nap">NET-A-PORTER</span>';
