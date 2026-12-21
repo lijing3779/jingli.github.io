@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Winning the First Click — ModeSens | Jing Li</title>
+    <meta
+      name="description"
+      content="Jing Li’s four-week redesign of the ModeSens browser extension, from hidden points to one-tap rewards on Chrome and Safari."
+    />
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./homepage/dm-sans.woff2" />
+    <link rel="stylesheet" href="modesens/portfolio.css" />
+    <link rel="stylesheet" href="modesens/case.css" />
+    <link rel="stylesheet" href="modesens/extension.css" />
+    <script defer src="modesens/case.js"></script>
+  </head>
+  <body>
+    <a href="#overview" class="skip">Skip to case study</a>
+    <div class="read-progress" aria-hidden="true"></div>
+    <header class="wrap nav">
+      <a class="brand" href="./"
+        ><img width="129" height="41" src="img/logo-name.svg" alt="Jing Li, Product Designer"
+      /></a>
+
+      <nav id="main-nav" aria-label="Portfolio">
+        <a href="./#work">Work</a
+        ><a href="./#about">About</a
+        ><a
+          href="https://drive.google.com/file/d/1qgL5K1CNeyF_Dqw8vbQFWYK6vqGQyzKB/view"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Résumé</a
+        >
+      </nav>
+      <a class="contact" href="mailto:lijing3779@gmail.com"
+        ><svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="3" />
+          <path d="m4 7 8 6 8-6" /></svg
+        >Get in touch</a
+      >
+      <button class="menu" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M3 8h18M3 16h18" /></svg
+        ><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5" /></svg>
+      </button>
+    </header>
+    <main>
+      <section class="wrap hero" aria-labelledby="case-title">
+        <div class="intro">
+          <h1 id="case-title">
+            Winning the First
+            <span
+              >Click<svg viewBox="0 0 51 53" class="rays" aria-hidden="true">
+                <path
+                  d="M5 25 11 5M17 32 36 13M24 46 46 40"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-width="6.5"
+                /></svg
+            ></span>
+          </h1>
+          <p>Redesigning the ModeSens browser extension so shoppers can earn rewards in one tap.</p>
+        </div>
+        <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+          <defs>
+            <symbol viewBox="0 0 24 24" id="replay"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8m0-6v6h6" /></symbol>
+            <symbol viewBox="0 0 24 24" id="search">
+              <circle cx="10" cy="10" r="7" />
+              <path d="m15 15 6 6" />
+            </symbol>
+            <symbol viewBox="0 0 24 24" id="heart">
+              <path d="M12 21 3 12C-2 6 6-1 12 6c6-7 14 0 9 6Z" />
+            </symbol>
+            <symbol viewBox="0 0 24 24" id="shopping">
+              <path d="M4 7h16l1 14H3L4 7Zm4 0V5a4 4 0 0 1 8 0v2" />
+            </symbol>
+            <symbol viewBox="0 0 24 24" id="shop">
+              <path
+                d="M4 10v11h16V10M1.5 8.5l3-6h15l3 6C22.5 13 16 13 16 9c0 4-8 4-8 0 0 4-6.5 4-6.5-.5ZM9 21v-6h6v6"
+              />
+            </symbol>
+            <symbol viewBox="0 0 24 24" id="coupon">
+              <path d="M2 4h20v5a3 3 0 0 0 0 6v5H2v-5a3 3 0 0 0 0-6zM9 16l6-8M9 9h.1m5.8 6h.1" />
+            </symbol>
+            <symbol viewBox="0 0 24 24" id="shimmer">
+              <path
+                stroke="none"
+                fill="currentColor"
+                d="M12 0c2.5 9 3 10 12 12-9 2-9.5 3-12 12-2-9-3-10-12-12C9 10 10 9 12 0Z"
+              />
+            </symbol>
+            <symbol viewBox="0 0 24 24" id="yes"><path d="m5 12 5 5 9-10" /></symbol>
+            <symbol viewBox="0 0 24 24" id="close"><path d="m5 5 14 14M19 5 5 19" /></symbol>
+            <symbol viewBox="0 0 24 24" id="clock">
+              <circle cx="12" cy="12" r="9.5" />
+              <path d="M12 6v6l4 2" />
+            </symbol>
+            <symbol viewBox="0 0 24 24" id="phone-status">
+              <path d="M3 12a13 13 0 0 1 18 0M6 15a9 9 0 0 1 12 0m-9 3a5 5 0 0 1 6 0m-3 3h0" />
+            </symbol>
+          </defs>
+        </svg>
+        <figure
+          class="simulation lead"
+          data-demo
+          aria-label="Interactive reconstruction of the ModeSens extension"
+        >
+          <div class="stage">
+            <div class="scene">
+              <div class="browser" aria-hidden="true">
+                <div class="toolbar">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <svg viewBox="0 0 78 20" class="browser-actions">
+                    <path d="M15 10H3m6-6-6 6 6 6m20-6h12m-6-6 6 6-6 6M72 6a7 7 0 1 0 1 7M73 1v6h-6" />
+                  </svg>
+                  <div class="address">
+                    <svg viewBox="0 0 24 24" class="icon">
+                      <rect x="5" y="10" width="14" height="11" rx="2" />
+                      <path d="M8 10V7a4 4 0 1 1 8 0v3" /></svg
+                    >net-a-porter.com
+                  </div>
+                  <img src="modesens/modesens.png" alt="" /><svg class="icon" viewBox="0 0 24 24">
+                    <path
+                      d="M3 21v-7a3 3 0 1 0 0-6V4h6a3 3 0 1 1 6 0h5v5a3 3 0 1 1 0 6v6h-6a3 3 0 1 0-6 0Z"
+                    />
+                  </svg>
+                  <span class="kebab">•••</span>
+                </div>
+                <div class="shop-header">
+                  <div>
+                    <svg class="icon"><use href="#search" /></svg><span>Search</span>
+                  </div>
+                  <strong class="nap">NET-A-PORTER</strong>
+                  <div>
+                    <span>Sign in</span><svg class="icon"><use href="#heart" /></svg
+                    ><svg class="icon"><use href="#shopping" /></svg>
+                  </div>
+                </div>
+                <div class="shop-nav">
+                  <span>New In</span><span>Designers</span><span>Clothing</span><span>Shoes</span
+                  ><span>Bags</span><span>Jewelry</span><span>Accessories</span><span>Beauty</span
+                  ><span>Sale</span>
+                </div>
+                <div class="product">
+                  <img src="modesens/joan-worn.jpg" alt="" fetchpriority="high" />
+                  <img src="modesens/joan-product.jpg" alt="" fetchpriority="high" />
+                  <div class="product-detail">
+                    <strong>KHAITE</strong>Joan large leather tote<span>$3,980</span><br />Color &nbsp;
+                    <b>Burgundy</b><i></i>One size<em>Add to Bag</em>
+                  </div>
+                </div>
+              </div>
+              <div class="extension-frame" data-mount></div>
+            </div>
+          </div>
+          <figcaption>
+            <span data-status>Interactive mockup &nbsp;·&nbsp; Sample offers</span
+            ><button type="button" class="reset" data-action="reset">
+              <svg class="icon" aria-hidden="true"><use href="#replay" /></svg>Reset demo
+            </button>
+          </figcaption>
+        </figure>
+      </section>
+
+      <div class="wrap reading">
+        <nav class="contents" aria-label="Case study sections">
+          <a href="#overview" aria-current="location">Overview</a>
+          <a href="#background">Background</a>
+          <a href="#solution">Decisions</a>
+          <a href="#process">Process</a>
+          <a href="#results">Results</a>
+          <a href="#reflection">Reflection</a>
+        </nav>
+        <article class="study">
+          <section id="overview">
+            <p class="eyebrow">Overview</p>
+            <h2>One click before checkout</h2>
+            <p>
+              ModeSens helps shoppers compare prices across fashion retailers. It earns a commission only when
+              it gets the last referral click before checkout. Our extension hid the rewards that gave
+              shoppers a reason to make that click.
+            </p>
+            <p>
+              I led a four-week redesign that put the offer on the product page. Shoppers could activate
+              points with one tap. We launched on Chrome before Black Friday.
+            </p>
+            <p class="measurement">Launch impact · Week before launch vs. mid-December</p>
+            <div class="outcomes">
+              <div><strong>11×</strong><span>as many shoppers activating rewards</span></div>
+              <div><strong>9×</strong><span>as many orders through the extension</span></div>
+              <div><strong>4.8×</strong><span>the previous share of ModeSens sales</span></div>
+            </div>
+            <dl class="facts">
+              <div>
+                <dt>Timeline</dt>
+                <dd>Oct – Nov 2026<br />4 weeks to launch</dd>
+              </div>
+              <div>
+                <dt>My role</dt>
+                <dd>
+                  Lead Product Designer<br />UX &amp; interaction design<br />Usability testing<br />Design QA
+                </dd>
+              </div>
+              <div>
+                <dt>Team</dt>
+                <dd>2 product managers<br />Founder, 4 engineers<br />Copywriter<br />Brand designer</dd>
+              </div>
+              <div>
+                <dt>Platforms</dt>
+                <dd>Chrome on desktop<br />Safari on macOS<br />Safari on iOS</dd>
+              </div>
+            </dl>
+          </section>
+          <section id="background">
+            <p class="eyebrow">Background</p>
+            <h2>ModeSens was losing the last click</h2>
+            <p>
+              On a retailer’s product page, Rakuten, Honey and Capital One Shopping all compete for the same
+              click. Each shows a shopper what they could earn. Our extension waited for the shopper to open
+              it.
+            </p>
+            <p>
+              We had about 5,000 weekly Chrome users. Most never opened the panel that showed their points
+              offer.
+            </p>
+            <figure class="before">
+              <div
+                class="old-pair well"
+                role="img"
+                aria-label="Before the redesign, a small ModeSens icon appeared on the product page. Shoppers had to open a panel and look below the shopping tools to find rewards."
+              >
+                <div class="legacy closed">
+                  <div class="mini-frame">
+                    <b>NET-A-PORTER</b><img src="modesens/joan-worn.jpg" loading="lazy" alt="" /><img
+                      src="modesens/joan-product.jpg"
+                      loading="lazy"
+                      alt=""
+                    /><img class="mini-mark" src="modesens/modesens.png" alt="" loading="lazy" />
+                  </div>
+                </div>
+                <div class="legacy opened">
+                  <div class="mini-frame">
+                    <b>NET-A-PORTER</b><img src="modesens/joan-worn.jpg" alt="" loading="lazy" /><img
+                      src="modesens/joan-product.jpg"
+                      alt=""
+                      loading="lazy"
+                    />
+                    <div class="oldpanel">
+                      <div class="msword">MODESENS</div>
+                      <span>Compare prices</span><span>Coupons</span><span>Save to Wishlist</span
+                      ><em>Earn points on this order</em>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption>
+                <span><b>Closed</b> &nbsp;Only the icon was visible.</span
+                ><span><b>Open</b> &nbsp;The points offer came last.</span>
+              </figcaption>
+            </figure>
+            <h3>What shaped the design</h3>
+            <dl class="constraints">
+              <div>
+                <dt>Four weeks</dt>
+                <dd>We had to be live before Black Friday, our biggest shopping week.</dd>
+              </div>
+              <div>
+                <dt>Explicit consent</dt>
+                <dd>
+                  Only a shopper’s click could start tracking. Opening a preview automatically had to leave it
+                  off.
+                </dd>
+              </div>
+              <div>
+                <dt>Different offers</dt>
+                <dd>A product might have a coupon, a better price at another store, both, or neither.</dd>
+              </div>
+              <div>
+                <dt>Small screens</dt>
+                <dd>
+                  On iPhone, a pop-up could cover the product, and Safari required a separate setup step.
+                </dd>
+              </div>
+            </dl>
+          </section>
+          <section id="solution">
+            <p class="eyebrow">Key decisions</p>
+            <h2>What should the shopper see first?</h2>
+            <div class="feature">
+              <div class="decision-copy">
+                <p class="index-label">Decision 1</p>
+                <h3>Give shoppers one clear action</h3>
+                <p>
+                  My first design gave equal weight to points, coupons, other stores and saving the item. It
+                  was hard to tell which action earned rewards.
+                </p>
+                <p>
+                  I replaced that menu with a small preview. One button activates points and opens the full
+                  panel, where shoppers can explore the other tools.
+                </p>
+                <p>
+                  If tracking is already on, we skip the preview. Shoppers can also snooze it. Someone running
+                  another extension might choose that offer instead, and I was comfortable leaving the choice
+                  to them.
+                </p>
+              </div>
+              <figure class="detail-demo simulation" data-demo>
+                <div class="well experiment"><div class="extension-frame" data-mount></div></div>
+                <figcaption>
+                  <span data-status>Try the activation button.</span
+                  ><button class="reset" data-action="reset">
+                    <svg class="icon" aria-hidden="true"><use href="#replay" /></svg>Reset
+                  </button>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="decision">
+              <p class="index-label">Decision 2</p>
+              <h3>Give price comparison a place up front</h3>
+              <p>
+                Our founder wanted to lead with coupons. I wanted to show other stores first. A shopper might
+                find a lower price or a size that had sold out. I kept coming back to the question, “Am I
+                buying this in the right place?”
+              </p>
+              <p>
+                We shipped the coupon-first version. Activation reached <b>5.33%</b> on pages with both a
+                coupon and other stores. On all other page types it ranged from 1.2% to 2.1%.
+              </p>
+              <figure class="compare">
+                <div
+                  class="well comparison"
+                  role="img"
+                  aria-label="Two ModeSens preview designs. The launch design highlights four coupons. The alternative leads with four stores that carry the item."
+                >
+                  <div>
+                    <div class="sample" data-offer="coupons"></div>
+                    <b>Coupons first</b>
+                  </div>
+                  <div>
+                    <div class="sample" data-offer="stores"></div>
+                    <b>Other stores first</b>
+                  </div>
+                </div>
+                <figcaption>Two ways to present the same offers.</figcaption>
+              </figure>
+              <figure class="activation" aria-label="Activation rates by available offers">
+                <h4>Activation by page type</h4>
+                <div class="bar">
+                  <span>Coupon and other stores</span>
+                  <div class="track"><i></i></div>
+                  <b>5.33%</b>
+                </div>
+                <div class="bar lower">
+                  <span>All other page types</span>
+                  <div class="track"><i></i></div>
+                  <b>1.2–2.1%</b>
+                </div>
+                <figcaption>
+                  The shaded end of the lower bar shows the range across other page types.
+                </figcaption>
+              </figure>
+              <p>
+                These rates compared the offers available on each page. They couldn’t tell us which layout
+                performed better. They did give us a reason to surface other stores in the default view, which
+                I did in the next update.
+              </p>
+            </div>
+
+            <div class="decision mobile-decision">
+              <p class="index-label">Decision 3</p>
+              <h3>Keep the product in view on iPhone</h3>
+              <p>
+                I recommended skipping the automatic preview on mobile. A small floating icon lets the shopper
+                keep looking at the product. One tap activates points and opens the full panel.
+              </p>
+              <figure class="phones">
+                <div class="well phones-inner">
+                  <div
+                    class="handset"
+                    role="img"
+                    aria-label="Product page with a floating ModeSens icon at the right edge"
+                  >
+                    <div class="phone-top">
+                      9:41<i></i><svg class="icon"><use href="#phone-status" /></svg><span></span>
+                    </div>
+                    <div class="mob-store">
+                      <span>☰</span><strong class="nap">NET-A-PORTER</strong
+                      ><svg class="icon"><use href="#shopping" /></svg>
+                    </div>
+                    <div class="phone-shot">
+                      <img src="modesens/joan-worn.jpg" loading="lazy" alt="" /><img
+                        class="float-icon"
+                        src="modesens/modesens.png"
+                        loading="lazy"
+                        alt=""
+                      />
+                    </div>
+                    <div class="phone-data"><b>KHAITE</b>Joan large leather tote</div>
+                    <div class="phone-bar">net-a-porter.com</div>
+                  </div>
+                  <div
+                    class="handset"
+                    role="img"
+                    aria-label="After one tap, a panel shows that points are active and lists other stores"
+                  >
+                    <div class="phone-top">
+                      9:41<i></i><svg class="icon"><use href="#phone-status" /></svg><span></span>
+                    </div>
+                    <div class="mob-store">
+                      <span>☰</span><strong class="nap">NET-A-PORTER</strong
+                      ><svg class="icon"><use href="#shopping" /></svg>
+                    </div>
+                    <div class="phone-shot"><img src="modesens/joan-product.jpg" loading="lazy" alt="" /></div>
+                    <div class="phone-panel" data-phone-panel></div>
+                  </div>
+                  <div
+                    class="handset"
+                    role="img"
+                    aria-label="In-app Safari setup guide showing a switch to enable the ModeSens extension"
+                  >
+                    <div class="phone-top">
+                      9:41<i></i><svg class="icon"><use href="#phone-status" /></svg><span></span>
+                    </div>
+                    <div class="guide">
+                      <div class="msword">MODESENS</div>
+                      <strong>Enable ModeSens<br />in Safari</strong
+                      ><span>Turn on the extension to see rewards as you shop.</span>
+                      <div class="settings">
+                        <b>Extensions</b>
+                        <div><img src="modesens/modesens.png" loading="lazy" alt="" />ModeSens<i></i></div>
+                      </div>
+                      <b>Turn on ModeSens</b><span>In Safari’s extension settings, enable ModeSens.</span>
+                      <div class="pager"><i></i><i></i><i></i></div>
+                      <em>Continue</em>
+                    </div>
+                  </div>
+                </div>
+                <figcaption>
+                  <span>Floating icon</span><span>Points activated</span><span>Safari setup</span>
+                </figcaption>
+              </figure>
+
+              <p>
+                Setup was the harder part. Shoppers had to enable the extension in Safari settings, and many
+                got stuck. I designed a step-by-step guide in the app, with troubleshooting and error states
+                for people who still couldn’t get it working.
+              </p>
+            </div>
+          </section>
+          <section id="process">
+            <p class="eyebrow">Process</p>
+            <h2>Four weeks to launch</h2>
+            <p>
+              With three platforms and a fixed deadline, I needed to catch problems while the designs were
+              still easy to change.
+            </p>
+            <ol class="timeline">
+              <li>
+                <h3>Wireframes and a feasibility review</h3>
+                <p>
+                  I shared wireframes with engineering and our internal focus group in the same week. We could
+                  flag technical limits and confusing interactions together.
+                </p>
+              </li>
+              <li>
+                <h3>A clickable prototype</h3>
+                <p>
+                  I asked the focus group to work through the flow and sign off before engineering started.
+                </p>
+              </li>
+              <li>
+                <h3>Usability testing and design lock</h3>
+                <p>
+                  I tested the final design in Maze. I scheduled design lock separately from handoff so there
+                  was time to resolve open questions.
+                </p>
+              </li>
+              <li>
+                <h3>Handoff in two languages</h3>
+                <p>
+                  I delivered the screens with English and Chinese copy and closed out the remaining questions
+                  in one engineering review.
+                </p>
+              </li>
+              <li>
+                <h3>A company-wide bug bash</h3>
+                <p>
+                  I brought the team together to test real builds the day before we submitted to the Chrome
+                  Web Store.
+                </p>
+              </li>
+              <li>
+                <h3>November 16 · Chrome launch</h3>
+                <p>
+                  The extension went live on Chrome. Edge and Safari followed through their store review
+                  processes.
+                </p>
+              </li>
+            </ol>
+          </section>
+
+          <section id="results">
+            <p class="eyebrow">Results</p>
+            <h2>From 32 to 348 weekly shoppers</h2>
+            <p>
+              Before launch, 32 people accounted for 344 activations. Five weeks later, 348 different shoppers
+              activated rewards in a single week. That shift in who used the extension mattered most to me.
+            </p>
+            <p>
+              I compared the seven days before launch with a week in mid-December, after the Black Friday
+              rush.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <caption class="sr">
+                  Comparison of two seven-day periods before and after the redesign
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Metric</th>
+                    <th scope="col">Week before launch</th>
+                    <th scope="col">Mid-December week</th>
+                    <th scope="col">Change</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Shoppers who activated</th>
+                    <td>32</td>
+                    <td>348</td>
+                    <td>10.9×</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Orders</th>
+                    <td>6</td>
+                    <td>55</td>
+                    <td>9.2×</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Commission</th>
+                    <td>$194</td>
+                    <td>$2,007</td>
+                    <td>10.3×</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Share of ModeSens sales</th>
+                    <td>0.11%</td>
+                    <td>0.53%</td>
+                    <td>4.8×</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="footnote">
+                Orders, sales and commission are shown before returns. Multiples use the figures shown.
+              </p>
+            </div>
+            <p>
+              December is a busier shopping month, so I put the most weight on the extension’s share of total
+              ModeSens sales. It rose from <b>0.11% to 0.53%</b>. That comparison helps account for overall
+              sales volume, though seasonality may still have played a role.
+            </p>
+          </section>
+
+          <section id="reflection">
+            <p class="eyebrow">Reflection</p>
+            <h2>What I’d test earlier</h2>
+            <p>
+              I’d start with a signed-out shopper on a real phone and follow them from setup through checkout.
+              After launch we found that signing in from the mobile extension could open a loop of new tabs.
+            </p>
+            <p>
+              We also learned that one marketplace required the icon to open a preview first. I’d check those
+              partner rules before settling on a one-tap flow for every store.
+            </p>
+            <p>
+              Even one of our most active shoppers couldn’t tell what “5× points” was worth or how many points
+              he had. I’d show the dollar value and current balance together.
+            </p>
+            <h3>Reaching new shoppers</h3>
+            <p>
+              Existing users became more active, but installs hadn’t grown yet. My next step is to show what
+              the extension can do before someone installs it, in more places across the ModeSens site and
+              app.
+            </p>
+            <a
+              class="story-link contact"
+              href="https://calendly.com/islijing/quick-call-w-jing-li"
+              rel="noopener noreferrer"
+              target="_blank"
+              >Get the full story</a
+            >
+          </section>
+        </article>
+      </div>
+      <section class="wrap related" aria-labelledby="other-title">
+        <div class="related-head">
+          <h2 id="other-title">More projects</h2>
+          <a href="./#work">All work</a>
+        </div>
+        <div class="other-grid">
+          <article class="card plus" data-type="Mobile">
+            <a href="milesplus.html"
+              ><div class="cover">
+                <div class="projectname">
+                  <h3>Miles+</h3>
+                  <p>Subscription design</p>
+                </div>
+                <div
+                  class="art"
+                  role="img"
+                  aria-label="Miles+ calculator, membership benefits and account screens"
+                >
+                  <div class="device left">
+                    <img loading="lazy" src="homepage/plus.webp" alt="" width="1900" height="1254" />
+                  </div>
+                  <div class="device center">
+                    <img loading="lazy" src="homepage/plus.webp" alt="" width="1900" height="1254" />
+                  </div>
+                </div>
+              </div>
+              <span class="sr">Read case study</span></a
+            >
+          </article>
+          <article class="card rewards" data-type="Mobile">
+            <a href="miles2.html"
+              ><div class="cover">
+                <div class="projectname">
+                  <h3>Miles Rewards</h3>
+                  <p>Discovery & redemption</p>
+                </div>
+                <div
+                  class="art"
+                  role="img"
+                  aria-label="Reward discovery, brand recommendations and nearby offers"
+                >
+                  <img
+                    loading="lazy"
+                    class="trio"
+                    src="homepage/rewards-grid.webp"
+                    width="1400"
+                    height="782"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <span class="sr">Read case study</span></a
+            >
+          </article>
+          <article class="card snap" data-type="Web">
+            <a href="snapcheck.html"
+              ><div class="cover">
+                <div class="projectname">
+                  <h3>SnapCheck</h3>
+                  <p>Web app redesign</p>
+                </div>
+                <div class="art" role="img" aria-label="SnapCheck digital payment form and check preview">
+                  <div class="browser-shot">
+                    <img loading="lazy" src="homepage/snap.webp" width="1900" height="1254" alt="" />
+                  </div>
+                </div>
+              </div>
+              <span class="sr">Read case study</span></a
+            >
+          </article>
+        </div>
+      </section>
+    </main>
+    <div class="wrap credits">
+      <details>
+        <summary>About the visuals</summary>
+        <p>
+          These reconstructed screens illustrate the design decisions. The offers and prices are examples. The
+          demo runs on this page and never tracks purchases.
+        </p>
+        <p>
+          Extension reference and icon from the
+          <a
+            href="https://chromewebstore.google.com/detail/modesens-your-purchase-as/cmfmhegpbogfmojekmidappigcfbgbcb"
+            target="_blank"
+            rel="noopener noreferrer"
+            >ModeSens Chrome Web Store listing</a
+          >. KHAITE Joan tote photography from
+          <a
+            href="https://www.net-a-porter.com/en-us/shop/product/khaite/bags/shoulder-bags/joan-large-leather-tote/46376663163050514"
+            target="_blank"
+            rel="noopener noreferrer"
+            >NET-A-PORTER</a
+          >.
+        </p>
+      </details>
+    </div>
+    <footer class="wrap">
+      <span>© Jing Li 2026</span>
+      <div>
+        <a href="https://www.linkedin.com/in/isjingli/" target="_blank" rel="noopener noreferrer">LinkedIn</a
+        ><a href="mailto:lijing3779@gmail.com">Email</a
+        ><a
+          href="https://drive.google.com/file/d/1qgL5K1CNeyF_Dqw8vbQFWYK6vqGQyzKB/view"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Résumé</a
+        >
+      </div>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>

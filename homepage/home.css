@@ -347,6 +347,141 @@ footer > a:last-child {
   aspect-ratio: 1.37;
   border-radius: 4.2cqw;
 }
+/* ModeSens uses the same product photography as the interactive case study. */
+.modesens .cover {
+  background: linear-gradient(121deg, #efdbcc, #f7ebe0 48%, #ddbeab);
+  color: #442722;
+}
+.modesens .art {
+  font-size: .94cqw;
+  left: 3%;
+  top: 34.5%;
+  color: #141414;
+}
+.ms-store {
+  position: absolute;
+  left: 5em;
+  top: 0;
+  width: 87em;
+  height: 60em;
+  background: white;
+  overflow: hidden;
+  border-radius: 1.55em 1.55em 0 0;
+  box-shadow: 0 1em 4em #49251633;
+}
+.ms-toolbar {
+  display: grid;
+  place-items: center;
+  position: relative;
+  padding-block: .85em;
+  background: #fafafa;
+  border-bottom: 1px solid #1716150d;
+}
+.ms-toolbar span {
+  width: 71%;
+  font-size: 1.23em;
+  text-align: center;
+  padding: .22em;
+  border-radius: 3em;
+  background: #eeeef0;
+  color: #4b4b4b;
+}
+.ms-toolbar i {
+  position: absolute;
+  left: 1.5em;
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+  background: #fd645b;
+  box-shadow: 1.5em 0 #ffbf46, 3em 0 #39c351;
+}
+.ms-masthead {
+  font: 400 2.65em/2.6 Arial, sans-serif;
+  letter-spacing: .135em;
+  text-align: center;
+}
+.ms-bags {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .45em;
+  width: 69%;
+  margin-left: 2em;
+}
+.ms-panel {
+  position: absolute;
+  left: 58em;
+  top: 7em;
+  width: 33em;
+  background: #fff;
+  text-align: center;
+  padding: 1.45em 1.9em 1.6em;
+  border-radius: 2em;
+  box-shadow: 0 1em 4em #39221438, 0 .2em .65em #4001;
+}
+.ms-brand {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2em;
+  font-weight: 540;
+  letter-spacing: -.056em;
+}
+.ms-panel .ms-masthead {
+  font-size: 1.64em;
+  margin-block: .9em .36em;
+}
+.ms-panel strong {
+  display: block;
+  font-size: 3em;
+  letter-spacing: -.045em;
+  margin-bottom: .45em;
+}
+.ms-perk {
+  display: block;
+  margin: .43em auto;
+  background: #f8f7f4;
+  width: fit-content;
+  font-size: 1.52em;
+  border-radius: 2em;
+  padding: .28em .8em;
+}
+.ms-perk::before {content: "✦"; color: #986e36; margin-right: .5em;}
+.ms-activate {
+  position: relative;
+  margin-top: 1.38em;
+  background: #161514;
+  padding: .95em 0;
+  color: white;
+  font-size: 1.52em;
+  font-weight: 550;
+  text-transform: uppercase;
+  border-radius: .6em;
+}
+.ms-activate svg {
+  position: absolute;
+  width: 3.1em;
+  right: .6em;
+  top: 63%;
+  filter: drop-shadow(0 .17em .14em #25140a52);
+}
+.ms-icon {
+  position: absolute;
+  left: 92.25em;
+  top: 10em;
+  width: 5.7em;
+  border-radius: 1.4em;
+  box-shadow: 0 .4em 1.4em #3d241626;
+}
+/* The fifth project spans both columns only in the full desktop grid. */
+@media (min-width: 701px) {
+  .projects:has([data-filter="All"][aria-pressed="true"]) .modesens {
+    grid-column: 1 / -1;
+    .cover {aspect-ratio: 3.25; border-radius: 2.06cqw;}
+    .projectname {left: 5.5%; top: 50%; transform: translateY(-50%);}
+    .projectname h3 {font-size: clamp(1.75rem, 3.1cqw, 2.65rem);}
+    .projectname p {font-size: clamp(1rem, 1.58cqw, 1.24rem);}
+    .art {font-size: .628cqw;left: 32.5%; top: 12.5%;}
+  }
+}
 .plus .cover {
   background: linear-gradient(125deg, #ffead3, #ffd4a4 65%, #ffbd76);
   color: #4a260b;

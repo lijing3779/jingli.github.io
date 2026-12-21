@@ -26,7 +26,7 @@ for (const button of filters) {
       option.setAttribute("aria-pressed", String(option === button));
     }
     for (const project of projects) {
-      project.hidden = filter !== "All" && project.dataset.type !== filter;
+      project.hidden = filter !== "All" && !project.dataset.type.split(" ").includes(filter);
     }
   });
 }
