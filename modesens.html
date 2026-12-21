@@ -15,7 +15,9 @@
     <link rel="stylesheet" href="modesens/extension.css" />
     <link rel="stylesheet" href="homepage/header.css" />
     <script src="homepage/header.js" defer></script>
-    <script defer src="modesens/case.js?v=2"></script>
+    <link rel="stylesheet" href="modesens/demo.css?v=4" />
+    <script defer src="modesens/case.js?v=4"></script>
+    <script defer src="modesens/demo.js?v=4"></script>
   </head>
   <body>
     <a href="#overview" class="skip">Skip to case study</a>
@@ -88,6 +90,10 @@
               />
             </symbol>
             <symbol viewBox="0 0 24 24" id="yes"><path d="m5 12 5 5 9-10" /></symbol>
+            <symbol viewBox="0 0 24 24" id="snooze-gear" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M10.5 3h3l.6 1.95 1.4.58 1.8-.95 2.12 2.12-.95 1.8.58 1.4 1.95.6v3l-1.95.6-.58 1.4.95 1.8-2.12 2.12-1.8-.95-1.4.58-.6 1.95h-3l-.6-1.95-1.4-.58-1.8.95-2.12-2.12.95-1.8-.58-1.4L3 13.5v-3l1.95-.6.58-1.4-.95-1.8L6.7 4.58l1.8.95 1.4-.58Z" />
+              <circle cx="12" cy="12" r="3.8" />
+            </symbol>
             <symbol viewBox="0 0 24 24" id="close"><path d="m5 5 14 14M19 5 5 19" /></symbol>
             <symbol viewBox="0 0 24 24" id="clock">
               <circle cx="12" cy="12" r="9.5" />
@@ -98,61 +104,26 @@
             </symbol>
           </defs>
         </svg>
-        <figure
-          class="simulation lead"
-          data-demo
-          aria-label="Interactive reconstruction of the ModeSens extension"
-        >
-          <div class="stage">
-            <div class="scene">
-              <div class="browser" aria-hidden="true">
-                <div class="toolbar">
-                  <div class="dots"><i></i><i></i><i></i></div>
-                  <svg viewBox="0 0 78 20" class="browser-actions">
-                    <path d="M15 10H3m6-6-6 6 6 6m20-6h12m-6-6 6 6-6 6M72 6a7 7 0 1 0 1 7M73 1v6h-6" />
-                  </svg>
-                  <div class="address">
-                    <svg viewBox="0 0 24 24" class="icon">
-                      <rect x="5" y="10" width="14" height="11" rx="2" />
-                      <path d="M8 10V7a4 4 0 1 1 8 0v3" /></svg
-                    >net-a-porter.com
-                  </div>
-                  <img src="modesens/modesens.png" alt="" /><svg class="icon" viewBox="0 0 24 24">
-                    <path
-                      d="M3 21v-7a3 3 0 1 0 0-6V4h6a3 3 0 1 1 6 0h5v5a3 3 0 1 1 0 6v6h-6a3 3 0 1 0-6 0Z"
-                    />
-                  </svg>
-                  <span class="kebab">•••</span>
-                </div>
-                <div class="shop-header">
-                  <div>
-                    <svg class="icon"><use href="#search" /></svg><span>Search</span>
-                  </div>
-                  <strong class="nap">NET-A-PORTER</strong>
-                  <div>
-                    <span>Sign in</span><svg class="icon"><use href="#heart" /></svg
-                    ><svg class="icon"><use href="#shopping" /></svg>
-                  </div>
-                </div>
-                <div class="shop-nav">
-                  <span>New In</span><span>Designers</span><span>Clothing</span><span>Shoes</span
-                  ><span>Bags</span><span>Jewelry</span><span>Accessories</span><span>Beauty</span
-                  ><span>Sale</span>
-                </div>
-                <div class="product">
-                  <img src="modesens/joan-worn.jpg" alt="" fetchpriority="high" />
-                  <img src="modesens/joan-product.jpg" alt="" fetchpriority="high" />
-                  <div class="product-detail">
-                    <strong>KHAITE</strong>Joan large leather tote<span>$3,980</span><br />Color &nbsp;
-                    <b>Burgundy</b><i></i>One size<em>Add to Bag</em>
-                  </div>
-                </div>
+        <figure id="demo" class="simulation lead" data-demo aria-label="Interactive ModeSens extension demo">
+          <div class="stage design-stage">
+            <div class="ms-window">
+              <div class="ms-bar">
+                <span class="ms-lights" aria-hidden="true"></span>
+                <span class="ms-url" aria-hidden="true">fwrd.com/product/varley</span>
+                <button type="button" data-action="toolbar" aria-label="Toggle ModeSens extension" aria-expanded="true">
+                  <img src="modesens/modesens.png" alt="" />
+                </button>
               </div>
-              <div class="extension-frame" data-mount></div>
+              <div class="ms-catalog">
+                <img class="ms-retailer" alt="Varley pullover on a sample shopping page" width="2560" height="1416" src="modesens/demo/retailer.png" fetchpriority="high" />
+                <span class="ms-promo" aria-hidden="true">Free shipping and returns on all orders</span>
+                <span class="ms-retail-brand" aria-hidden="true"></span>
+              </div>
             </div>
+            <div class="ms-mount" data-mount></div>
           </div>
           <figcaption>
-            <span data-status>Interactive mockup &nbsp;·&nbsp; Sample offers</span
+            <span data-status>Try Activate &amp; View Coupons</span
             ><button type="button" class="reset" data-action="reset">
               <svg class="icon" aria-hidden="true"><use href="#replay" /></svg>Reset demo
             </button>
@@ -302,8 +273,8 @@
                   to them.
                 </p>
               </div>
-              <figure class="detail-demo simulation" data-demo>
-                <div class="well experiment"><div class="extension-frame" data-mount></div></div>
+              <figure id="activation" class="detail-demo simulation" aria-label="Try the activation flow" data-demo>
+                <div class="well ms-detail"><div class="ms-mount" data-mount></div></div>
                 <figcaption>
                   <span data-status>Try the activation button.</span
                   ><button class="reset" data-action="reset">
@@ -668,8 +639,9 @@
       <details>
         <summary>About the visuals</summary>
         <p>
-          These reconstructed screens illustrate the design decisions. The offers and prices are examples. The
-          demo runs on this page and never tracks purchases.
+          I used my Figma designs for the interactive demos and recreated the other screens to illustrate
+          decisions along the way. The products, offers and prices are examples. The demos run locally in
+          your browser and never track purchases.
         </p>
         <p>
           Extension reference and icon from the

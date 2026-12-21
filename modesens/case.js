@@ -16,7 +16,7 @@ function topRow(live, active) {
       '<button data-action="close" title="Close panel" aria-label="Close panel">' +
       symbol("close") +
       "</button>"
-    : symbol("close");
+    : (active ? symbol("snooze-gear") : "") + symbol("close");
   return '<div class="panel-top">' + wordmark + "<span>" + controls + "</span></div>";
 }
 function offer(stores, live) {
@@ -72,7 +72,7 @@ function couponsTable() {
   );
 }
 function activated(tab, saved, live) {
-  const tabs = ["Coupons", "More Stores", "Wishlist"];
+  const tabs = ["More Stores", "Coupons", "Wishlist"];
   const buttons = tabs
     .map((name, i) =>
       live
@@ -103,7 +103,7 @@ function activated(tab, saved, live) {
     '</div><div class="views">' +
     buttons +
     "</div>" +
-    (tab === 0 ? couponsTable() : tab === 1 ? storesTable() : wishlist) +
+    (tab === 0 ? storesTable() : tab === 1 ? couponsTable() : wishlist) +
     "</div>"
   );
 }
@@ -111,73 +111,7 @@ function activated(tab, saved, live) {
 for (const example of document.querySelectorAll("[data-offer]")) {
   example.innerHTML = offer(example.dataset.offer === "stores", false);
 }
-document.querySelector("[data-phone-panel]").innerHTML = activated(1, false, false);
-
-for (const demo of document.querySelectorAll("[data-demo]")) {
-  const node = demo.querySelector("[data-mount]");
-  const status = demo.querySelector("[data-status]");
-  const initial = status.innerHTML;
-  status.setAttribute("aria-live", "polite");
-  let active = false,
-    open = true,
-    tab = 0,
-    saved = false;
-  function draw(focus) {
-    const launcher =
-      '<button class="launcher" aria-expanded="' +
-      open +
-      '" data-action="toggle" aria-label="' +
-      (open ? "Minimize" : "Open") +
-      ' ModeSens extension">' +
-      mark +
-      (active ? check : "") +
-      "</button>";
-    node.innerHTML = launcher + (open ? (active ? activated(tab, saved, true) : offer(false, true)) : "");
-    node.classList.toggle("activated", active);
-    if (focus) node.querySelector(focus)?.focus({ preventScroll: true });
-    if (active && open && focus !== '[data-tab="0"]') node.querySelector(".panel").style.animation = "none";
-  }
-  demo.addEventListener("click", (e) => {
-    const button = e.target.closest("button[data-action]");
-    if (!button) return;
-    const action = button.dataset.action;
-    let focus = null;
-    if (action === "activate") {
-      active = true;
-      status.textContent = "Points activated in this demo.";
-      focus = '[data-tab="0"]';
-    } else if (action === "tab") {
-      tab = Number(button.dataset.tab);
-      focus = '[data-tab="' + tab + '"]';
-    } else if (action === "save") {
-      saved = !saved;
-      status.textContent = saved ? "Saved in this demo." : "Removed from this demo’s Wishlist.";
-      focus = '[data-action="save"]';
-    } else if (["toggle", "close", "snooze"].includes(action)) {
-      open = action === "toggle" && !open;
-      status.innerHTML = open
-        ? active
-          ? "Points activated in this demo."
-          : initial
-        : (action === "snooze" ? "Snoozed. " : "") + "Select the M icon to reopen.";
-      focus = open ? (active ? '[data-tab="' + tab + '"]' : '[data-action="activate"]') : ".launcher";
-    } else if (action === "reset") {
-      active = false;
-      open = true;
-      tab = 0;
-      saved = false;
-      status.innerHTML = initial;
-    }
-    draw(e.detail === 0 ? focus : null);
-  });
-  demo.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && open) {
-      node.querySelector('[data-action="close"]').click();
-      node.querySelector(".launcher").focus({ preventScroll: true });
-    }
-  });
-  draw();
-}
+document.querySelector("[data-phone-panel]").innerHTML = activated(0, false, false);
 
 const contents = document.querySelector(".contents");
 const links = Array.from(contents.querySelectorAll("a"));
